@@ -2795,6 +2795,94 @@ const ADDED_RECIPES = [
       ],
       "fodmapNote": "Not low-FODMAP as written — garlic powder, onion powder and wheat flour in the gravy. For low-FODMAP: leave out the garlic and onion powder (sear in garlic-infused oil instead of plain olive oil for the garlic flavor), thicken with a gluten-free flour blend, and check the chicken broth label for onion and garlic. Butter is generally fine. Stovetop, 30 minutes; the slow-cooker \"Crock Pot Chicken and Gravy\" is also in the cookbook."
   },
+  {
+      "id": "fam-add-brown-butter-banana-bread-chocolate-chip-cookies",
+      "name": "Brown Butter Banana Bread Chocolate Chip Cookies",
+      "emoji": "🍪",
+      "category": "desserts",
+      "time": "1 hr",
+      "serves": 16,
+      "difficulty": "medium",
+      "tags": [
+          "added",
+          "dessert",
+          "cookies",
+          "banana",
+          "brown butter",
+          "chocolate",
+          "baking"
+      ],
+      "source": "https://itsbrunchoklock.com/brown-butter-banana-bread-chocolate-chip-cookies/",
+      "added": "2026-12-02",
+      "ingredients": [
+          {
+              "qty": "1 cup",
+              "item": "unsalted butter"
+          },
+          {
+              "qty": "1½ cups",
+              "item": "brown sugar, packed"
+          },
+          {
+              "qty": "¼ cup",
+              "item": "granulated sugar"
+          },
+          {
+              "qty": "2 tsp",
+              "item": "vanilla extract"
+          },
+          {
+              "qty": "2",
+              "item": "egg yolks, room temperature"
+          },
+          {
+              "qty": "½ cup",
+              "item": "mashed banana (about 2 small-medium bananas), measured"
+          },
+          {
+              "qty": "2½ cups",
+              "item": "all-purpose flour, spooned and leveled"
+          },
+          {
+              "qty": "1½ tsp",
+              "item": "baking soda"
+          },
+          {
+              "qty": "1 tsp",
+              "item": "salt"
+          },
+          {
+              "qty": "1 tsp",
+              "item": "cornstarch"
+          },
+          {
+              "qty": "1½ cups",
+              "item": "semisweet chocolate chips, plus extra for topping"
+          },
+          {
+              "qty": "¼ cup",
+              "item": "mini chocolate chips"
+          },
+          {
+              "qty": "to taste",
+              "item": "flaky sea salt, for topping"
+          }
+      ],
+      "steps": [
+          "Brown the butter in a saucepan over low to medium heat, stirring the whole time, until it smells nutty and turns amber. Take it off the heat and let it cool 10 minutes.",
+          "In a separate bowl, whisk the flour, baking soda, salt and cornstarch together.",
+          "In a large bowl, whisk the cooled brown butter with the brown sugar and granulated sugar until smooth.",
+          "Add the egg yolks, mashed banana and vanilla. Whisk until the mixture is smooth and a little lighter in color.",
+          "Fold the dry ingredients in with a spatula, then fold in both kinds of chocolate chips. The dough will be sticky.",
+          "Chill the dough 30 to 45 minutes. Near the end, heat the oven to 350°F and line a baking sheet with parchment.",
+          "Roll the dough into 16 equal balls, dampening your hands slightly so it doesn't stick. If you like, roll the tops in more chips, leaving them sitting on the surface rather than pressed in.",
+          "Bake 12 to 14 minutes, until the edges are golden but the tops still look a little wet. They finish setting on the hot pan.",
+          "As soon as they come out, nudge each cookie round with a spoon, bowl or round cutter, then top with a few extra chips and flaky salt.",
+          "Let them sit on the pan 10 to 15 minutes, then move them to a wire rack for another 15 to 20 minutes to set.",
+          "Storage: airtight at room temperature up to 3 days (the banana changes the texture after that), or frozen up to 3 months; thaw 20 to 30 minutes. Dough keeps in the fridge up to 3 days; let it sit out 30 to 60 minutes before scooping."
+      ],
+      "fodmapNote": "Not low-FODMAP as written. All-purpose wheat flour has fructans, and ripe banana also has fructans, so check the Monash app for a low-FODMAP banana serving. For a lower-FODMAP batch, use a gluten-free 1:1 flour blend and a firmer, less-ripe banana. Butter, the sugars and semisweet chocolate are generally fine in normal amounts; check the Monash app for chocolate serving sizes."
+  },
 ];
 
 // Add to the family collection, skipping any id already present.
