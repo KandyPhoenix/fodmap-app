@@ -6050,4 +6050,271 @@ const KANDY_RECIPES = [
     "isCustom": true
   },
 
+  // ─── HIGH-FIBER (25 g a day guide, 2026-12-14) ───
+  {
+    "id": "kandy-fiber-chia-oat-overnight-oats",
+    "name": "Chia-Oat Overnight Oats with Raspberries",
+    "emoji": "🥣",
+    "category": "breakfast",
+    "time": "5 min + overnight",
+    "serves": 1,
+    "difficulty": "easy",
+    "tags": [
+      "high-fiber",
+      "gluten-free option",
+      "make ahead",
+      "vegetarian"
+    ],
+    "added": "2026-12-14",
+    "ingredients": [
+      {
+        "qty": "½ cup",
+        "item": "rolled oats (gluten-free if needed)"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "chia seeds"
+      },
+      {
+        "qty": "¾ cup",
+        "item": "lactose-free milk or almond milk"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "maple syrup"
+      },
+      {
+        "qty": "pinch",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "30",
+        "item": "raspberries (about ½ cup)"
+      }
+    ],
+    "steps": [
+      "Stir the oats, chia seeds, milk, maple syrup and cinnamon together in a jar.",
+      "Cover and refrigerate overnight, or at least 4 hours.",
+      "Stir, then top with the raspberries before eating."
+    ],
+    "fodmapNote": "Low-FODMAP as written when each item stays at its Monash low-FODMAP serving (½ cup oats, 2 tbsp chia, 30 raspberries); check the Monash app for current serving sizes. About 16 g fiber: oats 5 + chia 8 + raspberries 3, per Monash's fiber-per-serving figures. This is a big fiber jump in one meal, so add it after you have worked up slowly.",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-fiber-kiwi-chia-pudding",
+    "name": "Kiwi Chia Pudding",
+    "emoji": "🥝",
+    "category": "breakfast",
+    "time": "5 min + 2 hr chill",
+    "serves": 1,
+    "difficulty": "easy",
+    "tags": [
+      "high-fiber",
+      "gluten-free",
+      "make ahead",
+      "vegetarian"
+    ],
+    "added": "2026-12-14",
+    "ingredients": [
+      {
+        "qty": "2 tbsp",
+        "item": "chia seeds"
+      },
+      {
+        "qty": "½ cup",
+        "item": "lactose-free milk or almond milk"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "maple syrup (optional)"
+      },
+      {
+        "qty": "1 small",
+        "item": "green kiwi, peeled and sliced"
+      }
+    ],
+    "steps": [
+      "Stir the chia seeds, milk, vanilla and maple syrup together in a jar or bowl.",
+      "Wait 10 minutes, then stir again to break up any clumps.",
+      "Cover and chill at least 2 hours, or overnight.",
+      "Top with the sliced kiwi."
+    ],
+    "fodmapNote": "Low-FODMAP as written at these amounts (Monash lists 2 tbsp chia and 2 small green kiwis as low-FODMAP servings). About 11 g fiber: chia 8 g + about 3 g for one kiwi, which is half of Monash's 6 g for two (halved by math, not measured).",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-fiber-tuna-quinoa-tahini-bowl",
+    "name": "Tuna Quinoa Bowl with Tahini Dressing",
+    "emoji": "🥗",
+    "category": "lunch",
+    "time": "10 min",
+    "serves": 1,
+    "difficulty": "easy",
+    "tags": [
+      "high-fiber",
+      "high-protein",
+      "gluten-free",
+      "dairy-free"
+    ],
+    "added": "2026-12-14",
+    "ingredients": [
+      {
+        "qty": "1 cup",
+        "item": "cooked quinoa"
+      },
+      {
+        "qty": "1 medium",
+        "item": "carrot, grated"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "canned chickpeas, drained and rinsed"
+      },
+      {
+        "qty": "1 can (5 oz)",
+        "item": "tuna, drained"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "tahini"
+      },
+      {
+        "qty": "½",
+        "item": "lemon, juiced"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "garlic-infused olive oil"
+      },
+      {
+        "qty": "1–2 tbsp",
+        "item": "water"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper"
+      }
+    ],
+    "steps": [
+      "Whisk the tahini, lemon juice, garlic-infused oil and 1 tbsp water until smooth. Add more water if it is too thick, then season with salt and pepper.",
+      "Put the quinoa in a bowl and top with the carrot, chickpeas and tuna.",
+      "Drizzle with the tahini dressing."
+    ],
+    "fodmapNote": "Low-FODMAP as written when the quinoa, carrot, chickpeas (¼ cup, canned and rinsed) and tahini (2 tbsp) stay at their Monash low-FODMAP servings. Garlic-infused oil gives garlic flavor without the fructans. About 12 g fiber: quinoa 3 + carrot 3 + chickpeas 2 + tahini 4. If this bowl gives you symptoms, drop the chickpeas or the tahini first.",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-fiber-sheet-pan-salmon-potato-greens",
+    "name": "Sheet-Pan Salmon with Potato, Green Beans & Broccoli",
+    "emoji": "🐟",
+    "category": "dinner",
+    "time": "35 min",
+    "serves": 1,
+    "difficulty": "easy",
+    "tags": [
+      "high-fiber",
+      "high-protein",
+      "gluten-free",
+      "dairy-free",
+      "sheet pan"
+    ],
+    "added": "2026-12-14",
+    "ingredients": [
+      {
+        "qty": "½ medium",
+        "item": "potato, skin on, cut into 1-inch cubes"
+      },
+      {
+        "qty": "15",
+        "item": "green beans, trimmed"
+      },
+      {
+        "qty": "¾ cup",
+        "item": "broccoli florets"
+      },
+      {
+        "qty": "1",
+        "item": "salmon fillet (about 5 oz)"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "garlic-infused olive oil, divided"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper"
+      },
+      {
+        "qty": "1 wedge",
+        "item": "lemon"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F.",
+      "Toss the potato with half the oil, salt and pepper. Roast on a sheet pan for 15 minutes.",
+      "Add the green beans, broccoli and salmon to the pan. Brush them with the rest of the oil and season.",
+      "Roast 12–15 minutes more, until the salmon flakes easily and the potato is tender.",
+      "Squeeze the lemon over everything to serve."
+    ],
+    "fodmapNote": "Low-FODMAP as written. Plain salmon has no FODMAPs; keep the green beans to about 15 (Monash's low-FODMAP serving), and use plain salmon with no garlic or onion marinade. About 7 g fiber: potato with skin 2 + green beans 2 + broccoli 3.",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-fiber-tofu-buckwheat-stir-fry",
+    "name": "Tofu Buckwheat Stir-Fry",
+    "emoji": "🥢",
+    "category": "dinner",
+    "time": "20 min",
+    "serves": 1,
+    "difficulty": "easy",
+    "tags": [
+      "high-fiber",
+      "vegetarian",
+      "dairy-free",
+      "gluten-free option"
+    ],
+    "added": "2026-12-14",
+    "ingredients": [
+      {
+        "qty": "⅔ cup",
+        "item": "firm tofu, pressed and cubed (not silken)"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "garlic-infused oil"
+      },
+      {
+        "qty": "¼ medium",
+        "item": "red bell pepper, sliced"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "¾ cup",
+        "item": "cooked buckwheat groats"
+      },
+      {
+        "qty": "1–2 tsp",
+        "item": "soy sauce or tamari (tamari is gluten-free)"
+      }
+    ],
+    "steps": [
+      "Heat the oil in a skillet over medium-high. Add the tofu and cook, turning, until golden, 6–8 minutes.",
+      "Add the bell pepper and ginger and cook 3 minutes.",
+      "Stir in the buckwheat and soy sauce and cook until heated through."
+    ],
+    "fodmapNote": "Low-FODMAP as written when kept to these amounts: firm tofu (silken is high-FODMAP), ¼ red bell pepper and ¾ cup buckwheat are Monash low-FODMAP servings. Check your soy sauce serving in the Monash app. About 15 g fiber: buckwheat 7 + tofu 6 + bell pepper 2.",
+    "isCustom": true
+  },
+
 ];
