@@ -605,7 +605,9 @@ const GUIDE_TIPS = [
       ]},
       { title: '🥇 Most fiber per low-FODMAP serving', list: [
         'Chia seeds, 2 tbsp: 8 g',
-        'Popcorn, about 3½ cups: 8 g',
+        'Popcorn, store-bought, about 3½ cups: 8 g',
+        'Popcorn, home-popped from kernels, up to 7 cups popped (about 3½ tbsp kernels): about 8 g (7 cups × 1.15 g per cup, USDA). Measure the popped cups — kernel yield varies',
+        'Popcorn topper: 2 tbsp nutritional yeast adds about 2 g on one brand’s label — check yours',
         'Buckwheat groats, ¾ cup cooked: 7 g',
         'Green kiwi, 2 small: 6 g',
         'Passionfruit, 2: 6 g',
@@ -622,7 +624,7 @@ const GUIDE_TIPS = [
         'Lunch: Tuna Quinoa Bowl with Tahini Dressing, 12 g',
         'Dinner: Sheet-Pan Salmon with Potato, Green Beans & Broccoli, 7 g',
         'Dinner: Tofu Buckwheat Stir-Fry, 15 g',
-        'Snack: about 3½ cups popcorn (8 g) or 2 passionfruit (6 g)',
+        'Snack: about 3½ cups store-bought or 7 cups home-popped popcorn (8 g), or 2 passionfruit (6 g)',
       ]},
       { title: 'The rules that make fiber work', list: [
         'Go up slowly. Too much fiber too fast can cause gas, cramping, diarrhea and bloating',
