@@ -8016,8 +8016,76 @@
   }
 
 
+  // ── Today's Picks (planner) ───────────────────────────────
+  // A main, a side and a dessert or drink from the whole cookbook. The picks
+  // are fixed for the day (seeded by the date) so they stay put while Kandy
+  // plans; 🔀 Shuffle steps to a new set and is remembered until midnight.
+  const DAILY_PICKS_KEY = 'fodmap-daily-picks-shuffle';
+  const DAILY_PICK_SLOTS = [
+    { label: 'Main', cats: ['dinner'] },
+    { label: 'Side', cats: ['sides'] },
+    { label: 'Dessert or drink', cats: ['desserts', 'drinks'] },
+  ];
+  // Rubs, sauces and other building blocks aren't a meal on their own.
+  const NOT_A_PICK = /\b(rub|seasoning|marinade|sauce|gravy|dressing|vinaigrette|pie crust|syrup|frosting|icing|glaze|spice mix|stock|broth|drizzle|topping)\b/i;
+  function todayKey() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function dailyShuffleCount() {
+    try {
+      const v = JSON.parse(localStorage.getItem(DAILY_PICKS_KEY) || 'null');
+      return v && v.date === todayKey() ? (v.n | 0) : 0;
+    } catch (e) { return 0; }
+  }
+  function pickHash(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function getDailyPicks() {
+    const hidden = new Set(getHiddenRecipes());
+    const all = getAllRecipes().filter(r => r && !hidden.has(r.id) && r.name
+      && Array.isArray(r.steps) && r.steps.length && Array.isArray(r.ingredients) && r.ingredients.length >= 2
+      && !NOT_A_PICK.test(r.name));
+    const seed = `${todayKey()}|${dailyShuffleCount()}`;
+    return DAILY_PICK_SLOTS.map(slot => {
+      const pool = all.filter(r => slot.cats.includes(r.category))
+        .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+      if (!pool.length) return { slot, recipe: null };
+      return { slot, recipe: pool[pickHash(`${seed}|${slot.label}`) % pool.length] };
+    });
+  }
+  function renderDailyPicks() {
+    const grid = document.getElementById('daily-picks-grid');
+    if (!grid) return;
+    const picks = getDailyPicks();
+    grid.innerHTML = picks.map(({ slot, recipe }, i) => recipe ? `
+      <button type="button" class="daily-pick" data-pick="${i}">
+        <span class="daily-pick-slot">${escHtml(slot.label)}</span>
+        <span class="daily-pick-emoji" aria-hidden="true">${escHtml(recipe.emoji || '🍽️')}</span>
+        <span class="daily-pick-name">${escHtml(recipe.name)}</span>
+        <span class="daily-pick-meta">${recipe.time ? '⏱ ' + escHtml(String(recipe.time)) : ''}</span>
+      </button>` : `
+      <div class="daily-pick daily-pick-empty"><span class="daily-pick-slot">${escHtml(slot.label)}</span><span class="daily-pick-name">Nothing to suggest yet</span></div>`).join('');
+    grid.querySelectorAll('.daily-pick[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const p = picks[Number(btn.dataset.pick)];
+        if (p && p.recipe) openRecipeModal(p.recipe);
+      });
+    });
+  }
+  {
+    const shuffleBtn = document.getElementById('daily-picks-shuffle');
+    if (shuffleBtn) shuffleBtn.addEventListener('click', () => {
+      try { localStorage.setItem(DAILY_PICKS_KEY, JSON.stringify({ date: todayKey(), n: dailyShuffleCount() + 1 })); } catch (e) {}
+      renderDailyPicks();
+    });
+  }
+
   function renderPlanner() {
     renderPlaceBanner();
+    renderDailyPicks();
 
 
 

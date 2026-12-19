@@ -7950,3 +7950,36 @@ body.dark .wm-intro { color: #aaa; }
 body.dark .recipe-card-banner.has-img .recipe-card-emoji { background: rgba(30,30,40,0.9); }
 .rmodal-img { display: block; width: 100%; max-height: 280px; object-fit: cover; border-radius: 16px; margin: 0 auto 14px; }
 .rmodal-img + .rmodal-emoji { font-size: 36px; margin-bottom: 8px; }
+
+/* ── Today's Picks (planner) ─────────────────────────────── */
+.daily-picks {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 14px 16px 16px; margin: 0 0 18px;
+}
+.daily-picks-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.daily-picks-title { font-size: 18px; font-weight: 800; color: var(--text); }
+.daily-picks-sub { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.daily-picks-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.daily-pick {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
+  padding: 12px 14px; cursor: pointer; font: inherit; color: var(--text);
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+.daily-pick:hover, .daily-pick:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--accent); outline: none; }
+.daily-pick-slot { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.daily-pick-emoji { font-size: 30px; line-height: 1.1; }
+.daily-pick-name { font-size: 15px; font-weight: 700; line-height: 1.25; }
+.daily-pick-meta { font-size: 12px; color: var(--text-muted); }
+.daily-pick-empty { cursor: default; opacity: .7; }
+@media (max-width: 640px) {
+  .daily-picks { padding: 12px; }
+  .daily-picks-head { align-items: flex-start; }
+  .daily-picks-grid { grid-template-columns: 1fr; gap: 8px; }
+  .daily-pick { flex-direction: row; align-items: center; flex-wrap: wrap; column-gap: 10px; padding: 10px 12px; }
+  .daily-pick-slot { width: 100%; }
+  .daily-pick-emoji { font-size: 26px; }
+  .daily-pick-name { flex: 1; min-width: 0; }
+  .daily-pick-meta { width: 100%; padding-left: 36px; }
+}
+#daily-picks-shuffle { white-space: nowrap; flex-shrink: 0; }
