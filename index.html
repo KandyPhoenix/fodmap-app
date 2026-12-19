@@ -191,6 +191,18 @@
         </div>
       </div>
 
+      <!-- ── Today's picks: a main, a side and a dessert or drink, new each day ── -->
+      <section class="daily-picks" id="daily-picks" aria-label="Today's picks">
+        <div class="daily-picks-head">
+          <div>
+            <div class="daily-picks-title">✨ Today's Picks</div>
+            <div class="daily-picks-sub" id="daily-picks-sub">A main, a side and something sweet from your cookbook — new every day.</div>
+          </div>
+          <button type="button" class="action-btn" id="daily-picks-shuffle" title="Show three different recipes">🔀 Shuffle</button>
+        </div>
+        <div class="daily-picks-grid" id="daily-picks-grid"><!-- populated by JS --></div>
+      </section>
+
       <!-- Shown while a recipe from Recipes is being added (📅 Add to Meal Planner) -->
       <div class="place-banner" id="place-banner" role="status" hidden></div>
 
@@ -205,20 +217,6 @@
         <!-- populated by JS -->
       </div>
 
-      <!-- ── Progress tracker ──────────────────── -->
-      <div class="progress-section">
-        <div class="progress-header">
-          <div class="progress-title">⭐ My Progress</div>
-          <div class="progress-sub">Tap any day you stuck to your plan and earn a gold star. Swipe or use the arrows to look back over the months.</div>
-        </div>
-        <div class="progress-carousel-wrap">
-          <button id="progress-prev" class="progress-nav-btn" title="Earlier months">‹</button>
-          <div class="progress-carousel" id="progress-carousel">
-            <!-- populated by JS -->
-          </div>
-          <button id="progress-next" class="progress-nav-btn" title="Later months">›</button>
-        </div>
-      </div>
 
     </main>
   </div>
