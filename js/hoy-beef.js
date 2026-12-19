@@ -4384,7 +4384,7 @@ const HOY_BEEF_RECIPES = [
       "Cook the peppers and onion with the saved marinade 5–7 minutes until soft.",
       "Slice the steak thinly against the grain and serve with the vegetables."
     ],
-    "fodmapNote": "High-FODMAP as written: onion; garlic; high-fructose or high-polyol fruit. For low-FODMAP: use green onion tops and garlic-infused oil instead of onion; use garlic-infused oil instead of garlic; swap in low-FODMAP fruit such as oranges, grapes, strawberries, blueberries or pineapple. Check the Monash FODMAP app for exact serving sizes."
+    "fodmapNote": "High-FODMAP as written: onion; garlic. For low-FODMAP: use green onion tops and garlic-infused oil instead of onion; use garlic-infused oil instead of garlic."
   },
   {
     "id": "fam-hoy-fajita-marinade",
@@ -4447,7 +4447,7 @@ const HOY_BEEF_RECIPES = [
       "Trim the meat and put it in a dish or bag.",
       "Pour the marinade over, seal, and refrigerate 3–6 hours before cooking."
     ],
-    "fodmapNote": "High-FODMAP as written: garlic; high-fructose or high-polyol fruit. For low-FODMAP: use garlic-infused oil instead of garlic; swap in low-FODMAP fruit such as oranges, grapes, strawberries, blueberries or pineapple. Check the Monash FODMAP app for exact serving sizes."
+    "fodmapNote": "High-FODMAP as written: garlic. For low-FODMAP: use garlic-infused oil instead of garlic."
   },
   {
     "id": "fam-hoy-slow-cooker-mexican-brisket",
