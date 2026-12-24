@@ -291,7 +291,7 @@ const KANDY_RECIPES = [
       'Sprinkle pumpkin seeds or walnuts over the top.',
       'Drizzle with maple syrup if desired. Serve immediately.',
     ],
-    fodmapNote: 'Lactose-free yogurt is essential here — regular yogurt is high in lactose. Strawberries are low FODMAP. Keep blueberries to 1/4 cup per person. Pumpkin seeds and walnuts are both safe.',
+    fodmapNote: 'Lactose-free yogurt is essential here — regular yogurt is high in lactose. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Keep blueberries to 1/4 cup per person. Pumpkin seeds and walnuts are both safe.',
     isCustom: true,
   },
 
@@ -349,7 +349,7 @@ const KANDY_RECIPES = [
       'Taste and add more maple syrup if needed.',
       'Pour into two glasses. Drink immediately.',
     ],
-    fodmapNote: '⚠️ Peanut butter is limited to 2 tbsp per person — do not exceed. Use plain smooth peanut butter (just peanuts + salt). Strawberries are FODMAP-free. Maple syrup is the safe sweetener here — never use honey.',
+    fodmapNote: '⚠️ Peanut butter is limited to 2 tbsp per person — do not exceed. Use plain smooth peanut butter (just peanuts + salt). As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Maple syrup is the safe sweetener here — never use honey.',
     isCustom: true,
   },
 
@@ -533,7 +533,7 @@ const KANDY_RECIPES = [
       'Cook 2–3 min per side until golden brown. Add more butter between batches.',
       'Serve topped with fresh berries and a drizzle of maple syrup.',
     ],
-    fodmapNote: 'GF bread avoids wheat fructans. Check vanilla extract label — pure vanilla is fine, but some imitation vanillas contain additives. Strawberries are FODMAP-free; keep blueberries to 1/4 cup per person.',
+    fodmapNote: 'GF bread avoids wheat fructans. Check vanilla extract label — pure vanilla is fine, but some imitation vanillas contain additives. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Keep blueberries to 1/4 cup per person.',
     isCustom: true,
   },
 

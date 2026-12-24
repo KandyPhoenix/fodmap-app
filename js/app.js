@@ -2229,7 +2229,7 @@
 
     if (existingStarterBtn) existingStarterBtn.remove();
 
-    if (recipe.starterReminder) {
+    if (food.starterReminder) {
 
       const btn = document.createElement('button');
 
