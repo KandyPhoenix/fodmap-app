@@ -168,7 +168,7 @@ const RECIPES = [
 
       { qty: '1 tsp', item: 'vanilla extract' },
 
-      { qty: '1 cup', item: 'fresh strawberries, hulled and sliced' },
+      { qty: '10 medium', item: 'fresh strawberries, hulled and sliced' },
 
       { qty: '2 tbsp', item: 'pumpkin seeds, to serve' },
 
@@ -188,7 +188,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Chia seeds are low FODMAP. As written, the strawberries (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for the 2 jars. A great make-ahead breakfast for busy mornings.'
+    fodmapNote: 'Chia seeds are low FODMAP. Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. A great make-ahead breakfast for busy mornings.'
 
   },
 
@@ -1528,7 +1528,7 @@ const RECIPES = [
 
     ingredients: [
 
-      { qty: '1 cup', item: 'fresh or frozen strawberries' },
+      { qty: '5 medium', item: 'strawberries, fresh or frozen' },
 
       { qty: '1 cup', item: 'almond milk' },
 
@@ -1552,7 +1552,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Not low FODMAP as written: 1 cup of strawberries is well over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Use 5 berries instead. Lactose-free yogurt provides creaminess without the lactose.'
+    fodmapNote: 'Strawberries are set at 5, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Frozen berries make it thicker. Lactose-free yogurt provides creaminess without the lactose.'
 
   },
 
@@ -1732,7 +1732,8 @@ const RECIPES = [
 
     ingredients: [
 
-      { qty: '2 cups', item: 'frozen strawberries' },
+      { qty: '10 medium', item: 'strawberries, frozen' },
+      { qty: '1 cup', item: 'frozen pineapple chunks' },
 
       { qty: '1/2', item: 'firm banana, frozen' },
 
@@ -1746,7 +1747,7 @@ const RECIPES = [
 
     steps: [
 
-      'Freeze strawberries and banana in advance (at least 2 hours, or overnight).',
+      'Freeze strawberries, pineapple and banana in advance (at least 2 hours, or overnight).',
 
       'Add frozen fruit to a food processor. Process, scraping down sides as needed.',
 
@@ -1758,7 +1759,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Not low FODMAP as written: 1 cup of strawberries per person is well over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. For low-FODMAP, use 10 berries for the 2 servings and make up the rest with frozen pineapple. No added sugar and no dairy.'
+    fodmapNote: 'Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Pineapple replaces the rest of the berries (½ cup per person). Keep the banana firm, not ripe. No added sugar and no dairy.'
 
   },
 
@@ -1984,7 +1985,7 @@ const RECIPES = [
 
       { qty: '1/2 tsp', item: 'vanilla extract' },
 
-      { qty: '3/4 cup', item: 'fresh strawberries, sliced' },
+      { qty: '5 medium', item: 'fresh strawberries, sliced' },
 
     ],
 
@@ -2004,7 +2005,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Keep oats to ¼ cup dry per person for the low-FODMAP serving. As written, ¾ cup of strawberries is over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 5 berries. Make up to 3 jars at once for the week ahead.'
+    fodmapNote: 'Keep oats to ¼ cup dry per person for the low-FODMAP serving. Strawberries are set at 5, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Make up to 3 jars at once for the week ahead.'
 
   },
 
@@ -3732,7 +3733,7 @@ const RECIPES = [
 
       { qty: '1 tbsp', item: 'butter, for the pan' },
 
-      { qty: '1 cup (150g)', item: 'fresh strawberries, sliced' },
+      { qty: '10 medium', item: 'fresh strawberries, sliced' },
 
       { qty: '2 tbsp', item: 'maple syrup, to serve' },
 
@@ -3756,7 +3757,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Rice flour is completely low FODMAP. Lactose-free milk keeps the crepes safe. The strawberries here (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 10 berries for 2 people.'
+    fodmapNote: 'Rice flour is completely low FODMAP. Lactose-free milk keeps the crepes safe. Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person.'
 
   },
 
@@ -4896,7 +4897,7 @@ const RECIPES = [
 
     ingredients: [
 
-      { qty: '1 cup (150g)', item: 'fresh strawberries, hulled and halved' },
+      { qty: '10 medium', item: 'fresh strawberries, hulled and halved' },
 
       { qty: '2', item: 'kiwi fruits, peeled and sliced' },
 
@@ -4924,7 +4925,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'The strawberries here (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 10 berries for 2 people. The other fruits also have FODMAP limits, and they add up in one bowl. Pineapple is safe at ¾ cup. Use firm banana — ripe bananas are higher in fructans. Avoid high-FODMAP fruits like mango, apple, pear, and watermelon.'
+    fodmapNote: 'Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. The other fruits also have FODMAP limits, and they add up in one bowl. Pineapple is safe at ¾ cup. Use firm banana — ripe bananas are higher in fructans. Avoid high-FODMAP fruits like mango, apple, pear, and watermelon.'
 
   },
 
@@ -5148,7 +5149,7 @@ const RECIPES = [
 
       { qty: '—', item: 'Strawberry sauce' },
 
-      { qty: '2 cups (300g)', item: 'fresh strawberries, hulled and halved' },
+      { qty: '20 medium', item: 'fresh strawberries, hulled and halved' },
 
       { qty: '2 tbsp', item: 'maple syrup' },
 
@@ -5172,7 +5173,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Use lactose-free cream or regular heavy cream (very low lactose). Lactose-free milk keeps this fully safe. The sauce (½ cup of berries each) runs a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 20 berries for the 4 servings. A beautiful, impressive dessert that is naturally gluten-free.'
+    fodmapNote: 'Use lactose-free cream or regular heavy cream (very low lactose). Lactose-free milk keeps this fully safe. The sauce uses 20 strawberries for 4 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. A beautiful, impressive dessert that is naturally gluten-free.'
 
   },
 

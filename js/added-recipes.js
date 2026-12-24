@@ -2544,8 +2544,8 @@ const ADDED_RECIPES = [
       "added": "2026-10-27",
       "ingredients": [
           {
-              "qty": "1 cup",
-              "item": "strawberries (a big handful)"
+              "qty": "5 medium",
+              "item": "strawberries"
           },
           {
               "qty": "1",
@@ -2577,7 +2577,7 @@ const ADDED_RECIPES = [
           "Blend until smooth. Add ice if you like it colder, or swap the yogurt for a splash of coconut water for a lighter, more hydrating version.",
           "Drink right away."
       ],
-      "fodmapNote": "Watch three things: 1 cup of strawberries is over the low-FODMAP limit, so use 5 medium berries; regular Greek yogurt has lactose, so use lactose-free Greek yogurt, and keep the avocado to about 2 thin slices (⅛ of an avocado) to stay low-FODMAP."
+      "fodmapNote": "Strawberries are cut to 5, the low-FODMAP limit (the original uses 1 cup). Watch two things: regular Greek yogurt has lactose, so use lactose-free Greek yogurt, and keep the avocado to about 2 thin slices (⅛ of an avocado) to stay low-FODMAP."
   },
   {
       "id": "fam-add-marry-me-chicken-once-upon-a-chef",
