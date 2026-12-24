@@ -2887,6 +2887,7 @@ const SNACKS = [
       { name: 'Pumpkin or sunflower seeds', note: 'Low FODMAP at ~2 tbsp; great protein and crunch for a trail-mix base.' },
       { name: 'Certified low-FODMAP snack bars', note: 'Look for the Monash or FODMAP Friendly logo (e.g. FODY, Casa de Sante). Most regular bars have honey/inulin.' },
       { name: 'Beef jerky / biltong', note: 'High protein and portable — but check the label: many have onion or garlic. Choose a plain one.' },
+      { name: "Homemade trail mix", note: "Walnuts, macadamias, pumpkin seeds and dark chocolate chips. Leave out the raisins and cashews. Recipe: “Low-FODMAP Trail Mix.”" },
     ]
   },
   {
@@ -2913,6 +2914,9 @@ const SNACKS = [
       { name: 'Aged cheese — cheddar, swiss, parmesan', note: 'Hard cheeses are very low in lactose. Babybel and string cheese travel well.' },
       { name: 'Lactose-free yogurt', note: 'A safe creamy snack — add blueberries or a few walnuts.' },
       { name: 'Olives', note: 'Low FODMAP and shelf-stable in single-serve packs.' },
+      { name: "Salsa with plain corn tortilla chips", note: "Most jarred salsa has onion and garlic, so read the label or make “Sassy Low-FODMAP Salsa” from your recipes. Choose lightly salted or unsalted chips." },
+      { name: "Kale chips", note: "Kale is low FODMAP. Skip bags seasoned with garlic or onion powder. Recipe: “Simple Baked Kale Chips.”" },
+      { name: "Sweet potato chips", note: "Low FODMAP only in a small portion, about ½ cup raw sweet potato (a quarter of the “Baked Sweet Potato Chips” recipe). Bigger servings add mannitol." },
     ]
   },
   {
@@ -2922,6 +2926,8 @@ const SNACKS = [
       { name: 'Dark chocolate', note: 'Low FODMAP at ~5 squares (30g). Milk chocolate is fine at ~4 squares.' },
       { name: 'Rice-malt-syrup or maple energy balls', note: 'Make with oats, peanut butter, seeds; sweeten with maple or rice malt syrup (not honey).' },
       { name: 'Lactose-free ice cream or sorbet', note: 'Sorbet is usually safe — check it isn’t apple/pear/mango based or sweetened with honey.' },
+      { name: "Meringue cookies", note: "Just egg whites and sugar, so no wheat or dairy. Check store-bought ones for sorbitol. Recipe: “Vanilla Meringue Cookies.”" },
+      { name: "Fruit popsicles", note: "Pick strawberry, orange or pineapple. Avoid apple or pear juice, mango, honey and high-fructose corn syrup. Recipe: “Strawberry Popsicles,” 1 per serving." },
     ]
   },
   {
@@ -2931,6 +2937,7 @@ const SNACKS = [
       { name: 'Trail mix with cashews, raisins or apple', note: 'Cashews, dried fruit and apple are all high FODMAP — a classic trigger combo.' },
       { name: 'Granola / “healthy” bars with honey, inulin or chicory root', note: 'These three are common high-FODMAP add-ins hiding in “gut-friendly” bars.' },
       { name: 'Dried fruit', note: 'Drying concentrates the FODMAPs — a few pieces can add up fast.' },
+      { name: "Regular oatmeal raisin cookies", note: "Raisins and wheat flour are both high FODMAP. The “Oatmeal Raisin Cookies” recipe lists swaps that fix both." },
       { name: 'Hummus & garlic dips', note: 'Chickpeas (large serve) plus garlic. Grab a plain cheese or nut snack instead.' },
       { name: 'Apples, pears, watermelon, mango', note: 'High in excess fructose and/or polyols — keep to the fruit list above.' },
     ]

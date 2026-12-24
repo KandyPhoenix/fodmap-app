@@ -2966,6 +2966,118 @@ const ADDED_RECIPES = [
       ],
       "fodmapNote": "Not low-FODMAP as written: regular French bread is wheat (fructans) and whole milk has lactose. For low-FODMAP: use gluten-free bread or a traditional spelt sourdough, and lactose-free milk. Check the bread label for inulin/chicory root, honey and high-fructose corn syrup. Eggs, butter, cinnamon, vanilla and pure maple syrup are generally fine. It's a sweet dish, with about 2 tbsp of brown sugar per serving, so check the Monash app for current serving sizes."
   },
+  {
+    "id": "fam-add-baked-sweet-potato-chips",
+    "name": "Baked Sweet Potato Chips",
+    "emoji": "🍠",
+    "category": "snacks",
+    "time": "2 hr 10 min",
+    "serves": 2,
+    "difficulty": "easy",
+    "tags": [
+      "added",
+      "snack",
+      "vegan",
+      "gluten-free"
+    ],
+    "source": "https://minimalistbaker.com/baked-sweet-potato-chips/",
+    "added": "2026-12-24",
+    "ingredients": [
+      {
+        "qty": "2 (about 5½ oz each)",
+        "item": "sweet potatoes"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "sea salt (optional)"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 250°F with a rack in the center. Line a baking sheet with parchment.",
+      "Wash and dry the sweet potatoes. Slice them as thin and even as you can, 1/16 to 1/8 inch; a mandoline helps. Thick slices won't crisp.",
+      "Toss with the olive oil, sprinkle with salt and lay out in a single layer.",
+      "Bake 1 hour 30 minutes to 1 hour 45 minutes, flipping once halfway. Check about every 10 minutes during the second hour so they don't burn.",
+      "Take them out when crisp and golden. Rest 10 minutes; soft centers firm up as they cool."
+    ],
+    "fodmapNote": "The portion matters here. Half the batch (the recipe's serving) is more sweet potato than the low-FODMAP limit. For low-FODMAP: eat about a quarter of the batch, which is close to ½ cup (2.6 oz) raw sweet potato. More than that adds mannitol. The Better Report article bakes them at 200°F for 1½ hours; this is the full recipe it links to."
+  },
+  {
+    "id": "fam-add-oatmeal-raisin-cookies",
+    "name": "Oatmeal Raisin Cookies",
+    "emoji": "🍪",
+    "category": "desserts",
+    "time": "30 min",
+    "serves": 48,
+    "difficulty": "easy",
+    "tags": [
+      "added",
+      "snack",
+      "sweet",
+      "baking"
+    ],
+    "source": "https://magazine.lmu.edu/articles/oatmeal-raisin-cookies/",
+    "added": "2026-12-24",
+    "ingredients": [
+      {
+        "qty": "½ cup + 6 tbsp",
+        "item": "unsalted butter, at room temperature"
+      },
+      {
+        "qty": "¾ cup",
+        "item": "brown sugar, firmly packed"
+      },
+      {
+        "qty": "½ cup",
+        "item": "granulated sugar"
+      },
+      {
+        "qty": "2",
+        "item": "large eggs"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1½ cups",
+        "item": "all-purpose flour"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "baking soda"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "3 cups",
+        "item": "old-fashioned oats (not instant)"
+      },
+      {
+        "qty": "1 cup",
+        "item": "raisins"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F.",
+      "Stir together the flour, baking soda, cinnamon and salt.",
+      "In a large bowl, beat the butter with both sugars on medium until creamy. Beat in the eggs and vanilla.",
+      "Mix in the flour mixture, then the oats and raisins.",
+      "Drop spoonfuls onto ungreased baking sheets, about 48 cookies.",
+      "Bake 8 to 10 minutes, until light golden brown.",
+      "Cool 1 minute on the sheets, then move to a rack."
+    ],
+    "fodmapNote": "Not low-FODMAP as written: raisins are high-FODMAP, and regular flour is wheat (fructans). For low-FODMAP: use a 1:1 gluten-free flour blend, and swap the raisins for chopped walnuts, dark chocolate chips or a small amount of dried cranberries. Oats are portion-limited too, so keep it to 1 or 2 cookies. The article didn't include a recipe, so this one comes from LMU Magazine."
+  },
 ];
 
 // Add to the family collection, skipping any id already present.
