@@ -3119,7 +3119,7 @@ const RECIPE_CALORIES = {
   'rice-congee':                200,
   'avocado-tuna-rice-cakes':    250,
   'egg-muffin-cups':            160,   // per 2 muffins
-  'overnight-oats-strawberry':  320,
+  'overnight-oats-strawberry':  300,
   'spinach-pineapple-smoothie': 185,
   'corn-tortilla-breakfast-wrap': 480,
   'savory-oat-poached-egg':     280,
@@ -3173,7 +3173,7 @@ const RECIPE_CALORIES = {
   'roast-pork-loin':            520,
   // ── Snacks ──
   'peanut-butter-smoothie':     280,
-  'strawberry-smoothie':        210,
+  'strawberry-smoothie':        185,
   'trail-mix':                  200,   // per 1/3 cup serving
   'carrot-peanut-butter':       220,
   'caprese-skewers':            180,
@@ -3183,7 +3183,7 @@ const RECIPE_CALORIES = {
   'banana-almond-butter-bites': 200,
   // ── Desserts ──
   'baked-banana':               180,
-  'strawberry-nice-cream':      160,
+  'strawberry-nice-cream':      175,
   'peanut-butter-bites':        140,   // per 2 bites
   'lemon-polenta-cake':         380,   // per slice
   'passionfruit-chia-pots':     200,
@@ -3201,7 +3201,7 @@ const RECIPE_CALORIES = {
   'kandy-wed-dinner':           490,
   'kandy-thu-breakfast':        280,
   'kandy-thu-dinner':           560,
-  'kandy-fri-breakfast':        320,
+  'kandy-fri-breakfast':        305,
   'kandy-fri-lunch':            420,
   'kandy-fri-dinner':           440,
   'kandy-sat-breakfast':        480,
@@ -3226,7 +3226,7 @@ const RECIPE_NUTRITION = {
   'rice-congee':                   { cal: 200, protein: 8,  fiber: 1  },
   'avocado-tuna-rice-cakes':       { cal: 250, protein: 28, fiber: 3  },
   'egg-muffin-cups':               { cal: 160, protein: 12, fiber: 1  },
-  'overnight-oats-strawberry':     { cal: 320, protein: 9,  fiber: 7  },
+  'overnight-oats-strawberry':     { cal: 300, protein: 9,  fiber: 6  },
   'spinach-pineapple-smoothie':    { cal: 185, protein: 3,  fiber: 6  },
   'corn-tortilla-breakfast-wrap':  { cal: 480, protein: 28, fiber: 4  },
   'savory-oat-poached-egg':        { cal: 280, protein: 12, fiber: 3  },
@@ -3298,7 +3298,7 @@ const RECIPE_NUTRITION = {
   'roast-pork-loin':               { cal: 520, protein: 52, fiber: 5  },
   // ── Snacks ──
   'peanut-butter-smoothie':        { cal: 280, protein: 8,  fiber: 4  },
-  'strawberry-smoothie':           { cal: 210, protein: 8,  fiber: 4  },
+  'strawberry-smoothie':           { cal: 185, protein: 8,  fiber: 2  },
   'trail-mix':                     { cal: 200, protein: 6,  fiber: 3  },
   'carrot-peanut-butter':          { cal: 220, protein: 9,  fiber: 6  },
   'caprese-skewers':               { cal: 180, protein: 8,  fiber: 2  },
@@ -3313,7 +3313,7 @@ const RECIPE_NUTRITION = {
   'deviled-eggs':                  { cal: 140, protein: 9,  fiber: 0  },
   // ── Desserts ──
   'baked-banana':                  { cal: 180, protein: 2,  fiber: 4  },
-  'strawberry-nice-cream':         { cal: 160, protein: 2,  fiber: 5  },
+  'strawberry-nice-cream':         { cal: 175, protein: 2,  fiber: 5  },
   'peanut-butter-bites':           { cal: 140, protein: 4,  fiber: 2  },
   'lemon-polenta-cake':            { cal: 380, protein: 6,  fiber: 2  },
   'passionfruit-chia-pots':        { cal: 200, protein: 5,  fiber: 11 },
@@ -3345,7 +3345,7 @@ const RECIPE_NUTRITION = {
   'kandy-wed-dinner':              { cal: 490, protein: 42, fiber: 7  },
   'kandy-thu-breakfast':           { cal: 280, protein: 13, fiber: 4  },
   'kandy-thu-dinner':              { cal: 560, protein: 42, fiber: 8  },
-  'kandy-fri-breakfast':           { cal: 320, protein: 11, fiber: 5  },
+  'kandy-fri-breakfast':           { cal: 305, protein: 11, fiber: 4  },
   'kandy-fri-lunch':               { cal: 420, protein: 13, fiber: 3  },
   'kandy-fri-dinner':              { cal: 440, protein: 42, fiber: 10  },
   'kandy-sat-breakfast':           { cal: 480, protein: 22, fiber: 4  },
@@ -3366,7 +3366,7 @@ const RECIPE_NUTRITION = {
   'diet-thu-breakfast':            { cal: 285, protein: 13, fiber: 3  },
   'diet-thu-lunch':                { cal: 440, protein: 14, fiber: 3  },
   'diet-thu-dinner':               { cal: 540, protein: 37, fiber: 4  },
-  'diet-fri-breakfast':            { cal: 320, protein: 11, fiber: 5  },
+  'diet-fri-breakfast':            { cal: 305, protein: 11, fiber: 4  },
   'diet-fri-lunch':                { cal: 390, protein: 27, fiber: 3  },
   'diet-fri-dinner':               { cal: 480, protein: 46, fiber: 6  },
   'diet-sat-breakfast':            { cal: 460, protein: 24, fiber: 3  },

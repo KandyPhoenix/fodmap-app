@@ -280,7 +280,7 @@ const KANDY_RECIPES = [
     tags: ['vegetarian', 'gluten-free', 'no-cook'],
     ingredients: [
       { qty: '2 cups',  item: 'lactose-free plain or vanilla yogurt' },
-      { qty: '1 cup',   item: 'strawberries, sliced' },
+      { qty: '10 medium',   item: 'strawberries, sliced' },
       { qty: '1/2 cup', item: 'blueberries' },
       { qty: '4 tbsp',  item: 'pumpkin seeds or chopped walnuts' },
       { qty: '2 tbsp',  item: 'maple syrup (optional)' },
@@ -291,7 +291,7 @@ const KANDY_RECIPES = [
       'Sprinkle pumpkin seeds or walnuts over the top.',
       'Drizzle with maple syrup if desired. Serve immediately.',
     ],
-    fodmapNote: 'Lactose-free yogurt is essential here — regular yogurt is high in lactose. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Keep blueberries to 1/4 cup per person. Pumpkin seeds and walnuts are both safe.',
+    fodmapNote: 'Lactose-free yogurt is essential here — regular yogurt is high in lactose. Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Keep blueberries to 1/4 cup per person. Pumpkin seeds and walnuts are both safe.',
     isCustom: true,
   },
 
@@ -339,7 +339,7 @@ const KANDY_RECIPES = [
     ingredients: [
       { qty: '2 cups',    item: 'unsweetened almond milk' },
       { qty: '4 tbsp',    item: 'smooth peanut butter (2 tbsp per person — do not exceed)' },
-      { qty: '1.5 cups',  item: 'frozen or fresh strawberries' },
+      { qty: '10 medium',  item: 'strawberries, frozen or fresh' },
       { qty: '2 tsp',     item: 'maple syrup' },
       { qty: '1 cup',     item: 'ice' },
     ],
@@ -349,7 +349,7 @@ const KANDY_RECIPES = [
       'Taste and add more maple syrup if needed.',
       'Pour into two glasses. Drink immediately.',
     ],
-    fodmapNote: '⚠️ Peanut butter is limited to 2 tbsp per person — do not exceed. Use plain smooth peanut butter (just peanuts + salt). As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Maple syrup is the safe sweetener here — never use honey.',
+    fodmapNote: '⚠️ Peanut butter is limited to 2 tbsp per person — do not exceed. Use plain smooth peanut butter (just peanuts + salt). Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Maple syrup is the safe sweetener here — never use honey.',
     isCustom: true,
   },
 
@@ -524,7 +524,7 @@ const KANDY_RECIPES = [
       { qty: '1 tsp',    item: 'pure vanilla extract (check label)' },
       { qty: '2 tbsp',   item: 'butter, for pan' },
       { qty: '2 tbsp',   item: 'maple syrup, to serve' },
-      { qty: '1 cup',    item: 'strawberries, sliced, or blueberries' },
+      { qty: '10 medium',    item: 'strawberries, sliced (or ½ cup blueberries)' },
     ],
     steps: [
       'In a shallow bowl, whisk together eggs, almond milk, and vanilla.',
@@ -533,7 +533,7 @@ const KANDY_RECIPES = [
       'Cook 2–3 min per side until golden brown. Add more butter between batches.',
       'Serve topped with fresh berries and a drizzle of maple syrup.',
     ],
-    fodmapNote: 'GF bread avoids wheat fructans. Check vanilla extract label — pure vanilla is fine, but some imitation vanillas contain additives. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people. Keep blueberries to 1/4 cup per person.',
+    fodmapNote: 'GF bread avoids wheat fructans. Check vanilla extract label — pure vanilla is fine, but some imitation vanillas contain additives. Strawberries are set at 10 for 2 people, which is the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Keep blueberries to 1/4 cup per person.',
     isCustom: true,
   },
 
