@@ -41,6 +41,8 @@ const FODMAP_PORTION_WATCH = [
   { triggers: ['ricotta'],            label: 'Ricotta',             safe: '2 tbsp per person. Moderate lactose.' },
   { triggers: ['rolled oats', 'gluten-free rolled oats'], label: 'Oats', safe: '¼ cup dry per person. Certified GF oats if also celiac.' },
   { triggers: ['blueberr'],           label: 'Blueberries',         safe: '20 berries is low FODMAP. ½ cup is moderate. Do not exceed ½ cup per person.' },
+  { triggers: ['strawberries'],       label: 'Strawberries',        safe: '5 medium berries (about ⅓ cup sliced) per person. 6 is moderate, 8 is high.' },
+  { triggers: ['grapes'],             label: 'Grapes',              safe: '6 grapes per person. 9–10 is moderate, 15 is high.' },
   { triggers: ['avocado'],            label: 'Avocado',             safe: '1/8 avocado per person. ¼ avocado pushes into moderate FODMAP range.' },
   { triggers: ['snow pea', 'snap pea'], label: 'Snow / Snap Peas',  safe: '5 pods per person max. Fructans increase quickly with larger servings.' },
   { triggers: ['celery'],             label: 'Celery',              safe: '¼ stalk per person. Larger amounts accumulate mannitol fast.' },
@@ -203,7 +205,7 @@ const FOODS = [
       { amount: '1 medium (120g)', rating: 'red', label: 'High FODMAP' }
     ],
     fodmaps: ['fructose', 'sorbitol'],
-    tip: 'Apples are high in both excess fructose and sorbitol. Even small amounts can trigger symptoms. Try strawberries or grapes as a lower-FODMAP alternative.'
+    tip: 'Apples are high in both excess fructose and sorbitol. Even small amounts can trigger symptoms. Try an orange or kiwi, or up to 5 strawberries, instead.'
   },
   {
     id: 'apricot', name: 'Apricot (fresh)', emoji: '🍑', category: 'fruits', rating: 'red',
@@ -286,10 +288,12 @@ const FOODS = [
   {
     id: 'grapes', name: 'Grapes', emoji: '🍇', category: 'fruits', rating: 'green',
     servings: [
-      { amount: '1 cup (150g)', rating: 'green', label: 'Low FODMAP' }
+      { amount: '6 grapes (1 oz)', rating: 'green', label: 'Low FODMAP' },
+      { amount: '9–10 grapes (1½ oz)', rating: 'yellow', label: 'Moderate FODMAP' },
+      { amount: '15 grapes (2.6 oz)', rating: 'red', label: 'High FODMAP' }
     ],
-    fodmaps: [],
-    tip: 'Grapes are low in FODMAPs and a great snack option. Both red and green grapes are safe in normal serving sizes.'
+    fodmaps: ['fructose'],
+    tip: 'Grapes are low FODMAP only at about 6 grapes, red or green. Monash retested them in 2021 and found more excess fructose than before, so a full handful is now too many.'
   },
   {
     id: 'kiwi', name: 'Kiwi', emoji: '🥝', category: 'fruits', rating: 'green',
@@ -393,10 +397,12 @@ const FOODS = [
   {
     id: 'strawberry', name: 'Strawberry', emoji: '🍓', category: 'fruits', rating: 'green',
     servings: [
-      { amount: '10 berries (150g)', rating: 'green', label: 'Low FODMAP' }
+      { amount: '5 medium berries (2.3 oz)', rating: 'green', label: 'Low FODMAP' },
+      { amount: '6 medium berries (2.6 oz)', rating: 'yellow', label: 'Moderate FODMAP' },
+      { amount: '8 medium berries (3.5 oz)', rating: 'red', label: 'High FODMAP' }
     ],
-    fodmaps: [],
-    tip: 'Strawberries are a great low-FODMAP fruit choice. Enjoy them fresh, in smoothies, or on lactose-free yoghurt.'
+    fodmaps: ['fructose'],
+    tip: 'Strawberries are low FODMAP at up to 5 medium berries, about ⅓ cup sliced. Monash retested them in 2021 and lowered the limit because of excess fructose.'
   },
   {
     id: 'watermelon', name: 'Watermelon', emoji: '🍉', category: 'fruits', rating: 'red',
@@ -2722,7 +2728,7 @@ const SUBSTITUTIONS = [
     id: 'fruit',
     label: '🍎 High-FODMAP Fruits',
     items: [
-      { avoid: 'Apple (raw)', use: 'Strawberries, grapes, or mandarin orange', note: 'Apples are high in both fructose and sorbitol. Strawberries, grapes, kiwi, and mandarins are great low-FODMAP swaps.' },
+      { avoid: 'Apple (raw)', use: 'Strawberries, grapes, or mandarin orange', note: 'Apples are high in both fructose and sorbitol. Mandarins and kiwi are great low-FODMAP swaps. Keep strawberries to 5 and grapes to 6 per person.' },
       { avoid: 'Pear', use: 'Unripe banana or kiwi', note: 'Pears are very high in sorbitol. Unripe bananas are low FODMAP. Ripe bananas are moderate — limit to 1 medium.' },
       { avoid: 'Mango (large serving)', use: '2 small slices (40g) as a garnish only', note: 'Mango is low FODMAP at 40g but becomes high quickly. Use sparingly — a couple of slices on top of yogurt or a smoothie.' },
       { avoid: 'Watermelon', use: 'Honeydew (½ cup) or cantaloupe (¼ cup)', note: 'Watermelon is very high in free fructose. Honeydew at ½ cup and cantaloupe at ¼ cup are the safer melon options.' },
@@ -2897,8 +2903,8 @@ const SNACKS = [
       { name: 'Firm banana', note: 'Low FODMAP when firm/just-ripe (1 medium). Overripe bananas climb into moderate FODMAP.' },
       { name: 'Orange or mandarin', note: 'Citrus is reliably low FODMAP — easy to peel and pack.' },
       { name: 'Kiwifruit', note: 'Low FODMAP at 2 small. Also helps keep things regular.' },
-      { name: 'Grapes', note: 'Low FODMAP at any normal handful — easy no-prep snack.' },
-      { name: 'Strawberries', note: 'Low FODMAP at ~5–10. Pack in a small tub.' },
+      { name: 'Grapes', note: 'Low FODMAP at only 6 grapes. A full handful (15) is high.' },
+      { name: 'Strawberries', note: 'Low FODMAP at 5 medium berries. 8 is high.' },
       { name: 'Blueberries', note: 'Low FODMAP at a small handful (~¼ cup). Great mixed with lactose-free yogurt.' },
       { name: 'Cantaloupe / rockmelon', note: 'Low FODMAP at ~¾ cup. (Watermelon and mango are high — skip those.)' },
     ]
@@ -2927,7 +2933,7 @@ const SNACKS = [
       { name: 'Rice-malt-syrup or maple energy balls', note: 'Make with oats, peanut butter, seeds; sweeten with maple or rice malt syrup (not honey).' },
       { name: 'Lactose-free ice cream or sorbet', note: 'Sorbet is usually safe — check it isn’t apple/pear/mango based or sweetened with honey.' },
       { name: "Meringue cookies", note: "Just egg whites and sugar, so no wheat or dairy. Check store-bought ones for sorbitol. Recipe: “Vanilla Meringue Cookies.”" },
-      { name: "Fruit popsicles", note: "Pick strawberry, orange or pineapple. Avoid apple or pear juice, mango, honey and high-fructose corn syrup. Recipe: “Strawberry Popsicles,” 1 per serving." },
+      { name: "Fruit popsicles", note: "Pick orange or pineapple, or strawberry in a small one. Avoid apple or pear juice, mango, honey and high-fructose corn syrup. Recipe: “Strawberry Popsicles,” 1 per serving." },
     ]
   },
   {
@@ -3553,19 +3559,19 @@ const FODMAP_ANALYZER = [
     exclude: ['apple cider vinegar', 'acv'],
     name: 'Apple', emoji: '🍎', fodmapType: 'Fructose + Sorbitol', verdict: 'high',
     issue: 'Apples are high in both excess fructose and sorbitol.',
-    fix: 'Replace with strawberries, grapes, mandarin, or kiwi. In baking, mashed unripe banana or unsweetened pumpkin puree can substitute for applesauce.'
+    fix: 'Replace with mandarin or kiwi, or a small amount of strawberries (5 per person) or grapes (6 per person). In baking, mashed unripe banana or unsweetened pumpkin puree can substitute for applesauce.'
   },
   {
     triggers: ['pear', 'pears'],
     name: 'Pear', emoji: '🍐', fodmapType: 'Sorbitol + Fructose', verdict: 'high',
     issue: 'Pears are very high in sorbitol.',
-    fix: 'Replace with kiwi, unripe banana, or firm strawberries in a similar quantity.'
+    fix: 'Replace with kiwi or unripe banana in a similar quantity, or strawberries at no more than 5 per person.'
   },
   {
     triggers: ['mango', 'mangoes'],
     name: 'Mango', emoji: '🥭', fodmapType: 'Excess Fructose', verdict: 'moderate',
     issue: 'Mango is only low FODMAP at 40g (2 thin slices) per person. More than that tips into high-FODMAP.',
-    fix: 'Limit to 40g per person as a garnish. For larger recipe amounts, replace with pineapple (generously low FODMAP) or diced strawberries.'
+    fix: 'Limit to 40g per person as a garnish. For larger recipe amounts, replace with pineapple (generously low FODMAP) or strawberries (5 per person at most).'
   },
   {
     triggers: ['watermelon'],
@@ -3663,7 +3669,7 @@ const FODMAP_ANALYZER = [
     triggers: ['blueberr'],
     name: 'Blueberries', emoji: '🫐', fodmapType: 'Excess Fructose', verdict: 'moderate',
     issue: 'Blueberries are safe at ½ cup (74g) per person. Above that they become high-FODMAP.',
-    fix: 'Keep to ½ cup per person. For larger amounts, replace extra blueberries with strawberries (no serving limit) or raspberries (½ cup per person limit).'
+    fix: 'Keep to ½ cup per person. For larger amounts, replace the extra blueberries with pineapple, orange or kiwi. Strawberries have a small limit too (5 per person).'
   },
   {
     triggers: ['beetroot', 'beet ', 'beets'],

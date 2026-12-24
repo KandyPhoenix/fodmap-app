@@ -188,7 +188,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Chia seeds are low FODMAP. Strawberries are safe in a 1-cup serving. A great make-ahead breakfast for busy mornings.'
+    fodmapNote: 'Chia seeds are low FODMAP. As written, the strawberries (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for the 2 jars. A great make-ahead breakfast for busy mornings.'
 
   },
 
@@ -1552,7 +1552,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Strawberries are one of the most FODMAP-friendly fruits — a whole cup is perfectly safe. Lactose-free yogurt provides creaminess without the lactose.'
+    fodmapNote: 'Not low FODMAP as written: 1 cup of strawberries is well over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. Use 5 berries instead. Lactose-free yogurt provides creaminess without the lactose.'
 
   },
 
@@ -1758,7 +1758,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'All naturally low FODMAP. No added sugar, no dairy, no artificial anything. A guilt-free dessert that even non-FODMAP followers love. Serve with fresh strawberries on top.'
+    fodmapNote: 'Not low FODMAP as written: 1 cup of strawberries per person is well over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person. For low-FODMAP, use 10 berries for the 2 servings and make up the rest with frozen pineapple. No added sugar and no dairy.'
 
   },
 
@@ -2004,7 +2004,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Keep oats to 1/4 cup dry (22g) per person for the low-FODMAP serving. Make up to 3 jars at once for the week ahead.'
+    fodmapNote: 'Keep oats to ¼ cup dry per person for the low-FODMAP serving. As written, ¾ cup of strawberries is over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 5 berries. Make up to 3 jars at once for the week ahead.'
 
   },
 
@@ -3756,7 +3756,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Rice flour is completely low FODMAP. Lactose-free milk keeps the crepes safe. Strawberries are low FODMAP at up to 10 berries (150g) per person.'
+    fodmapNote: 'Rice flour is completely low FODMAP. Lactose-free milk keeps the crepes safe. The strawberries here (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 10 berries for 2 people.'
 
   },
 
@@ -4924,7 +4924,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'All fruits here are low FODMAP at these serving sizes. Pineapple is safe at ¾ cup. Use firm banana — ripe bananas are higher in fructans. Avoid high-FODMAP fruits like mango, apple, pear, and watermelon.'
+    fodmapNote: 'The strawberries here (½ cup each) run a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 10 berries for 2 people. The other fruits also have FODMAP limits, and they add up in one bowl. Pineapple is safe at ¾ cup. Use firm banana — ripe bananas are higher in fructans. Avoid high-FODMAP fruits like mango, apple, pear, and watermelon.'
 
   },
 
@@ -5172,7 +5172,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Use lactose-free cream or regular heavy cream (very low lactose). Lactose-free milk keeps this fully safe. Strawberry sauce at this amount is well within the low-FODMAP limit (150g berries per person). A beautiful, impressive dessert that is naturally gluten-free.'
+    fodmapNote: 'Use lactose-free cream or regular heavy cream (very low lactose). Lactose-free milk keeps this fully safe. The sauce (½ cup of berries each) runs a little over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person, so use 20 berries for the 4 servings. A beautiful, impressive dessert that is naturally gluten-free.'
 
   },
 
@@ -5232,7 +5232,7 @@ const RECIPES = [
 
     ],
 
-    fodmapNote: 'Dark chocolate (70%+) is low FODMAP at 30g per serve — each serving has about 28g here. Milk chocolate and white chocolate have higher lactose and FODMAP content. Raspberries are low FODMAP at 10 berries (25g); strawberries at 10 berries (150g) are safe.'
+    fodmapNote: 'Dark chocolate (70%+) is low FODMAP at 30g per serve — each serving has about 28g here. Milk chocolate and white chocolate have higher lactose and FODMAP content. Raspberries are low FODMAP at 10 berries (25g); strawberries are low FODMAP at 5 medium berries.'
 
   },
 

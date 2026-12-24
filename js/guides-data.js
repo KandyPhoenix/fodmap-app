@@ -96,7 +96,7 @@ const SUPERFOODS_GUIDE = [
       { emoji: '🫐', name: 'Blueberries', fodmap: 'yellow', portion: '¼ cup safe; keep to a small handful',
         why: 'Among the highest-antioxidant everyday foods — anthocyanins linked to brain and heart health.',
         use: 'On lactose-free yogurt or oatmeal; frozen are just as good and cheaper.' },
-      { emoji: '🍓', name: 'Strawberries', fodmap: 'green', portion: '~10 medium berries',
+      { emoji: '🍓', name: 'Strawberries', fodmap: 'green', portion: '5 medium berries',
         why: 'More vitamin C than an orange per cup, with folate and polyphenols.',
         use: 'Straight snack, or sliced over oats with chia.' },
       { emoji: '🍊', name: 'Oranges', fodmap: 'green', portion: '1 medium',
@@ -521,7 +521,7 @@ const GUIDE_TIPS = [
       { title: '🍓 Sweet but safe', list: [
         'Firm banana with 2 tbsp peanut butter',
         'Kiwi or mandarin — portable and vitamin C loaded',
-        'Strawberries or grapes (about 1 cup)',
+        '5 strawberries or 6 grapes — small portions only',
         'Rice cakes with peanut butter and banana slices',
         'A square of dark chocolate (85%, ~¾ oz)',
       ]},
@@ -738,7 +738,7 @@ const GUIDE_TIPS = [
         'Plus: a thumb of healthy fat (olive oil, seeds, nuts in portion) and a calcium source most meals',
       ]},
       { title: 'Daily checkpoints', list: [
-        '2+ pieces of low-FODMAP fruit (kiwi, orange, strawberries, firm banana, grapes)',
+        '2+ pieces of low-FODMAP fruit (kiwi, orange, firm banana, 5 strawberries or 6 grapes)',
         '3 calcium hits (LF dairy, hard cheese, fortified milk, canned fish with bones)',
         'Protein at all three meals, not just dinner',
         'Oily fish twice a week for omega-3s',

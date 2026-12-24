@@ -268,7 +268,7 @@ const KANDY_DIET_RECIPES = [
       'Top with strawberries, blueberries, and pumpkin seeds.',
       'Drizzle with maple syrup if desired.',
     ],
-    fodmapNote: '✅ Dietician plan: no restricted ingredients. Lactose-free yogurt essential. Blueberries max ¼ cup per person. Strawberries are FODMAP-free.',
+    fodmapNote: '✅ Dietician plan: no restricted ingredients. Lactose-free yogurt essential. Blueberries max ¼ cup per person. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people.',
     isCustom: true,
   },
 
@@ -349,7 +349,7 @@ const KANDY_DIET_RECIPES = [
       'Blend all ingredients on high 30–45 seconds until smooth.',
       'Pour into two glasses and serve immediately.',
     ],
-    fodmapNote: '✅ Dietician plan: no restricted ingredients. Peanut butter max 2 tbsp per person. Plain PB only (peanuts + salt). Maple syrup only — never honey.',
+    fodmapNote: '✅ Dietician plan: no restricted ingredients. Peanut butter max 2 tbsp per person. Plain PB only (peanuts + salt). Maple syrup only — never honey. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people.',
     isCustom: true,
   },
 
@@ -515,7 +515,7 @@ const KANDY_DIET_RECIPES = [
       'Dip bread slices, soak 10–15 sec per side. Cook in butter 2–3 min per side until golden.',
       'Serve topped with strawberries and maple syrup.',
     ],
-    fodmapNote: '✅ Dietician plan: no restricted ingredients. GF bread avoids wheat fructans. Pure vanilla extract only. Strawberries are FODMAP-free.',
+    fodmapNote: '✅ Dietician plan: no restricted ingredients. GF bread avoids wheat fructans. Pure vanilla extract only. As written, the strawberries go over the low-FODMAP limit of 5 medium berries (about ⅓ cup sliced) per person; use 10 berries for 2 people.',
     isCustom: true,
   },
 
