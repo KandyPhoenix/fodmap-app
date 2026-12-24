@@ -1,4 +1,4 @@
-const CACHE = 'fodmap-v197';
+const CACHE = 'fodmap-v198';
 const ASSETS = [
   './',
   './index.html',

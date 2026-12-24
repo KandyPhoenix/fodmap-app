@@ -6317,4 +6317,153 @@ const KANDY_RECIPES = [
     "isCustom": true
   },
 
+  {
+    "id": "kandy-snack-simple-kale-chips",
+    "name": "Simple Baked Kale Chips",
+    "emoji": "🥬",
+    "category": "snacks",
+    "time": "25 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "snack",
+      "vegan",
+      "gluten-free",
+      "dairy-free"
+    ],
+    "source": "https://betterreport.com/healthy-snacks/",
+    "added": "2026-12-24",
+    "ingredients": [
+      {
+        "qty": "1 bunch",
+        "item": "curly kale"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "smoked paprika, or another plain spice (optional)"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 300°F. Line two baking sheets with parchment.",
+      "Pull the kale leaves off the stems and tear them into chip-size pieces. Wash them and dry them very well; wet kale steams instead of crisping.",
+      "Toss the leaves with the olive oil, salt and paprika until lightly coated.",
+      "Spread in a single layer and bake about 20 minutes, until crisp. Start checking at 15 minutes, since thin leaves brown fast.",
+      "Cool a few minutes on the pan. They are best the same day."
+    ],
+    "fodmapNote": "Low-FODMAP as written: kale, olive oil, salt and paprika. Keep garlic and onion powder out of the spice mix. The article gives the method (300°F, 20 minutes) but no amounts, so the quantities here are filled in.",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-snack-vanilla-meringue-cookies",
+    "name": "Vanilla Meringue Cookies",
+    "emoji": "🍥",
+    "category": "desserts",
+    "time": "2 hr 50 min",
+    "serves": 15,
+    "difficulty": "easy",
+    "tags": [
+      "snack",
+      "sweet",
+      "gluten-free",
+      "dairy-free",
+      "make-ahead"
+    ],
+    "source": "https://www.iheartnaptime.net/meringue-cookies/",
+    "added": "2026-12-24",
+    "ingredients": [
+      {
+        "qty": "4",
+        "item": "large egg whites, at room temperature"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "cream of tartar"
+      },
+      {
+        "qty": "1 pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "1 cup",
+        "item": "granulated sugar"
+      },
+      {
+        "qty": "1½ tsp",
+        "item": "vanilla extract"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 225°F and line a baking sheet with parchment. Use a very clean bowl and beaters; any grease keeps the whites from whipping.",
+      "Beat the egg whites, cream of tartar and salt on low until foamy.",
+      "Turn the mixer to high and add the sugar 1 tablespoon at a time. Beat until stiff and glossy. Rub a little between your fingers; if it feels gritty, beat 1 minute more.",
+      "Gently fold in the vanilla.",
+      "Pipe or spoon 1½- to 2-inch mounds onto the sheet, about 30 cookies.",
+      "Bake 1 hour, until dry on the outside. Turn the oven off and leave them inside 30 minutes with the door closed.",
+      "Crack the oven door and let them cool completely, about 1 hour, then lift them off the parchment.",
+      "Store airtight at room temperature up to 5 days. Skip making them on a humid day; they won't hold their shape."
+    ],
+    "fodmapNote": "Low-FODMAP as written: egg whites and regular table sugar, no wheat or dairy. A serving here is 2 cookies, about 1 tbsp of sugar. Store-bought: check the label for sorbitol or other sugar alcohols.",
+    "isCustom": true
+  },
+
+  {
+    "id": "kandy-snack-strawberry-popsicles",
+    "name": "Strawberry Popsicles",
+    "emoji": "🍓",
+    "category": "snacks",
+    "time": "4 hr 30 min",
+    "serves": 8,
+    "difficulty": "easy",
+    "tags": [
+      "snack",
+      "sweet",
+      "vegan",
+      "gluten-free",
+      "dairy-free",
+      "make-ahead"
+    ],
+    "source": "https://www.cookwithkushi.com/wprm_print/80682",
+    "added": "2026-12-24",
+    "ingredients": [
+      {
+        "qty": "1 lb",
+        "item": "strawberries, hulled"
+      },
+      {
+        "qty": "3 tbsp",
+        "item": "sugar (for the puree)"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "sugar (for the strawberry chunks)"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "lemon juice"
+      },
+      {
+        "qty": "1–2 tbsp",
+        "item": "water, only if the blender needs it"
+      }
+    ],
+    "steps": [
+      "Dice about 8 of the strawberries small enough to fit your molds. Toss them with 1 tbsp sugar and let them sit 15 minutes.",
+      "Blend the rest of the strawberries with 3 tbsp sugar and the lemon juice until smooth, adding a splash of water if needed. It should taste a little too sweet; freezing dulls it.",
+      "Divide the strawberry chunks among 8 popsicle molds and pour in the puree, leaving a little room at the top.",
+      "Add the sticks and freeze at least 4 hours or overnight.",
+      "Run the molds under warm water for 5 seconds to release. They keep up to 2 months in the freezer."
+    ],
+    "fodmapNote": "Low-FODMAP at 1 popsicle, which has about 2 oz of strawberries. Monash's low-FODMAP limit is about 5 medium strawberries (2.3 oz), so a second popsicle goes over. Be careful swapping fruit: mango, peach, cherry, apple and watermelon are high-FODMAP. Store-bought: check for apple or pear juice, honey and high-fructose corn syrup.",
+    "isCustom": true
+  },
+
 ];
