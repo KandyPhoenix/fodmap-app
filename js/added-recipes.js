@@ -2883,6 +2883,89 @@ const ADDED_RECIPES = [
       ],
       "fodmapNote": "Not low-FODMAP as written. All-purpose wheat flour has fructans, and ripe banana also has fructans, so check the Monash app for a low-FODMAP banana serving. For a lower-FODMAP batch, use a gluten-free 1:1 flour blend and a firmer, less-ripe banana. Butter, the sugars and semisweet chocolate are generally fine in normal amounts; check the Monash app for chocolate serving sizes."
   },
+  {
+      "id": "fam-hoy-french-toast-casserole",
+      "name": "French Toast Casserole",
+      "emoji": "🍞",
+      "category": "breakfast",
+      "time": "55 min",
+      "serves": 8,
+      "difficulty": "easy",
+      "tags": [
+          "added",
+          "breakfast",
+          "brunch",
+          "casserole",
+          "make ahead",
+          "christmas",
+          "baking"
+      ],
+      "source": "https://houseofyumm.com/french-toast-casserole/",
+      "added": "2026-12-24",
+      "ingredients": [
+          {
+              "qty": "14 oz",
+              "item": "French bread, cut into 1-inch cubes"
+          },
+          {
+              "qty": "6",
+              "item": "large eggs"
+          },
+          {
+              "qty": "1¾ cups",
+              "item": "whole milk"
+          },
+          {
+              "qty": "½ cup",
+              "item": "light brown sugar (for the custard)"
+          },
+          {
+              "qty": "2 tsp",
+              "item": "vanilla extract"
+          },
+          {
+              "qty": "¾ tsp",
+              "item": "cinnamon (for the custard)"
+          },
+          {
+              "qty": "½ cup",
+              "item": "light brown sugar (for the topping)"
+          },
+          {
+              "qty": "¼ tsp",
+              "item": "cinnamon (for the topping)"
+          },
+          {
+              "qty": "¼ tsp",
+              "item": "salt (for the topping)"
+          },
+          {
+              "qty": "4 tbsp",
+              "item": "unsalted butter, cold, cut into cubes (for the topping)"
+          },
+          {
+              "qty": "to taste",
+              "item": "powdered sugar, for serving (optional)"
+          },
+          {
+              "qty": "to taste",
+              "item": "maple syrup, for serving (optional)"
+          }
+      ],
+      "steps": [
+          "Heat the oven to 225°F. Spread the bread cubes on a baking sheet and dry them out for 12 to 15 minutes. If your bread is already stale, skip this.",
+          "Grease a 9x13-inch baking dish with non-stick spray.",
+          "In a bowl, whisk the eggs, milk, ½ cup brown sugar, vanilla and ¾ tsp cinnamon until smooth.",
+          "In a small bowl, stir together the topping: ½ cup brown sugar, ¼ tsp cinnamon and the salt.",
+          "Put the bread in the baking dish and pour the egg mixture evenly over it. Press the bread down gently so it all gets wet.",
+          "Let it soak 30 minutes at room temperature, or cover and refrigerate overnight to bake in the morning.",
+          "When you're ready to bake, heat the oven to 375°F. Sprinkle the topping over the bread and dot with the cold butter cubes.",
+          "Bake about 30 minutes, until the center is set and no longer wet (160°F inside). It may need longer straight from the fridge.",
+          "Dust with powdered sugar and serve with maple syrup, if you like.",
+          "Storage: covered in the fridge 3 to 4 days; reheat in the microwave or a 350°F oven. Freezes up to 2 months, baked or unbaked; thaw overnight in the fridge."
+      ],
+      "fodmapNote": "Not low-FODMAP as written: regular French bread is wheat (fructans) and whole milk has lactose. For low-FODMAP: use gluten-free bread or a traditional spelt sourdough, and lactose-free milk. Check the bread label for inulin/chicory root, honey and high-fructose corn syrup. Eggs, butter, cinnamon, vanilla and pure maple syrup are generally fine. It's a sweet dish, with about 2 tbsp of brown sugar per serving, so check the Monash app for current serving sizes."
+  },
 ];
 
 // Add to the family collection, skipping any id already present.
