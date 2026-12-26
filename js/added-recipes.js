@@ -3078,6 +3078,105 @@ const ADDED_RECIPES = [
     ],
     "fodmapNote": "Not low-FODMAP as written: raisins are high-FODMAP, and regular flour is wheat (fructans). For low-FODMAP: use a 1:1 gluten-free flour blend, and swap the raisins for chopped walnuts, dark chocolate chips or a small amount of dried cranberries. Oats are portion-limited too, so keep it to 1 or 2 cookies. The article didn't include a recipe, so this one comes from LMU Magazine."
   },
+  {
+    "id": "fam-add-truly-incredible-chocolate-chip-cookies",
+    "name": "Truly Incredible Chocolate Chip Cookies",
+    "emoji": "🍪",
+    "category": "desserts",
+    "time": "2 hr",
+    "serves": 16,
+    "difficulty": "easy",
+    "tags": [
+      "added",
+      "dessert",
+      "cookies",
+      "chocolate",
+      "nuts",
+      "spiced",
+      "baking"
+    ],
+    "source": "https://lindsayferro.substack.com/p/truly-incredible-chocolate-chip-cookies",
+    "added": "2026-12-26",
+    "ingredients": [
+      {
+        "qty": "8 tbsp",
+        "item": "salted butter"
+      },
+      {
+        "qty": "½ cup",
+        "item": "pure cane sugar"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "dark brown sugar, packed"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "pure vanilla extract"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "pure almond extract"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "ground nutmeg, plus more for topping"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "1",
+        "item": "whole egg"
+      },
+      {
+        "qty": "1½ cups",
+        "item": "all-purpose flour, plus a little more if needed"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "baking soda"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "fine sea salt"
+      },
+      {
+        "qty": "½ cup",
+        "item": "semisweet chocolate chips"
+      },
+      {
+        "qty": "½ cup",
+        "item": "dark chocolate chunks"
+      },
+      {
+        "qty": "½ cup",
+        "item": "mini milk chocolate chips"
+      },
+      {
+        "qty": "½ cup",
+        "item": "toasted nuts, roughly chopped (almonds or walnuts)"
+      },
+      {
+        "qty": "to taste",
+        "item": "flaky sea salt, for topping"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Microwave the butter 20 to 30 seconds, just until it is part liquid with some soft lumps left. Whisk it right away until it turns smooth and creamy.",
+      "Put the butter in a large bowl with both sugars and whisk by hand until creamy.",
+      "Add the nutmeg, cinnamon, vanilla, almond extract and egg. Whisk only 10 to 15 seconds, just until mixed in. Beating the egg longer makes the cookies stiff.",
+      "Add the flour, baking soda and salt and stir with a wooden spoon until it turns crumbly. Press the crumbs together with your hands into one ball that is easy to handle, neither wet nor dry. Work in a little more flour only if you need it.",
+      "Knead in all three chocolates and the nuts by hand.",
+      "Wrap the dough in plastic wrap and chill at least 1 hour. It keeps up to 24 hours in the fridge, or up to 6 months in the freezer if tightly wrapped.",
+      "Roll the cold dough into golf-ball-size balls, handling it quickly so it stays cold. Set them on a cold, parchment-lined baking sheet. Top each with a shake of nutmeg and a good pinch of flaky sea salt.",
+      "Bake 10 to 14 minutes, until puffy, dry on top and barely golden. Pull them while they still look pale and underdone; overbaking ruins them.",
+      "Cool on the pan about 30 minutes. They sink and set into dense, soft, buttery cookies.",
+      "Serve warm, with ice cream, or dunked in coffee. Store airtight at room temperature 5 to 7 days."
+    ],
+    "fodmapNote": "Not low-FODMAP as written. All-purpose wheat flour has fructans, and the three chocolates add up (milk chocolate carries lactose). The nut choice matters: walnuts or macadamias are low-FODMAP, almonds are fine only in small amounts, and cashews and pistachios are high-FODMAP, so skip those two. For a lower-FODMAP batch, use a gluten-free 1:1 flour blend, pick walnuts, and swap the milk chocolate chips for more dark chocolate. Butter, the sugars and the spices are generally fine. Keep it to 1 cookie and check the Monash app for chocolate serving sizes. The post doesn't say how many it makes; 16 is an estimate from golf-ball-size cookies."
+  },
 ];
 
 // Add to the family collection, skipping any id already present.
