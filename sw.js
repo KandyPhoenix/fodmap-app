@@ -1,4 +1,4 @@
-const CACHE = 'fodmap-v205';
+const CACHE = 'fodmap-v206';
 const ASSETS = [
   './',
   './index.html',
@@ -51,6 +51,7 @@ const ASSETS = [
   './js/hoy-chicken.js',
   './js/hoy-soups.js',
   './js/hoy-desserts.js',
+  './js/hoy-dinner.js',
   './js/week-menu.js',
   './js/nutrition-estimator.js',
   './js/recipe-import.js',
