@@ -4271,6 +4271,91 @@ const HOY_CHICKEN_RECIPES = [
       "Cover with the cream sauce and bake 15 minutes, then top with the rest of the cheese and bake 5 minutes more."
     ],
     "fodmapNote": "High-FODMAP as written: garlic; store broth or bouillon (usually made with onion and garlic); wheat; lactose (milk, sour cream, soft cheeses and the like). For low-FODMAP: use garlic-infused oil instead of garlic; use an onion- and garlic-free broth; use gluten-free flour, bread, buns or pasta and corn tortillas; use lactose-free milk, sour cream and cream cheese (hard and aged cheeses are fine)."
+  },
+  {
+    "id": "fam-hoy-chicken-curry-meatballs",
+    "name": "Chicken Curry Meatballs",
+    "emoji": "🍛",
+    "category": "dinner",
+    "time": "40 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "chicken",
+      "curry"
+    ],
+    "source": "https://houseofyumm.com/chicken-curry-meatballs/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2017/10/Chicken-Curry-Meatballs_-4.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 lb",
+        "item": "ground chicken"
+      },
+      {
+        "qty": "1/4 cup",
+        "item": "basil leaves, chopped"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced (for the meatballs)"
+      },
+      {
+        "qty": "1",
+        "item": "green onion, chopped"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "red curry paste (for the meatballs)"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "honey (for the meatballs)"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "",
+        "item": "oil, for pan-frying"
+      },
+      {
+        "qty": "1/2 cup",
+        "item": "yellow onion, diced"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced (for the sauce)"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "red curry paste (for the sauce)"
+      },
+      {
+        "qty": "1 (14 oz) can",
+        "item": "coconut milk"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "lime juice"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "honey (for the sauce)"
+      }
+    ],
+    "steps": [
+      "Mix the ground chicken with the basil, 2 cloves of garlic, green onion, 1 tsp curry paste, 1 tbsp honey and the salt.",
+      "Heat a thin layer of oil in a medium skillet over medium heat. Scoop the mixture with a spoon, roll it into balls between your palms, and set them in the hot oil.",
+      "Brown the meatballs on all sides without cooking them through. Move them to a plate.",
+      "Pour off the oil and put the skillet back on the heat. Cook the yellow onion and the other 2 cloves of garlic until soft.",
+      "Stir in 2 tbsp curry paste, then slowly pour in the coconut milk, stirring until smooth. Stir in the lime juice and 1 tsp honey.",
+      "Bring the sauce to a simmer, add the meatballs back, cover, and simmer about 20 minutes, until cooked through.",
+      "Serve warm, over long-grain white rice if you like."
+    ],
+    "fodmapNote": "High-FODMAP as written: garlic and yellow onion (fructans), honey (excess fructose), and red curry paste, which usually contains garlic and shallot. For low-FODMAP: cook in garlic-infused oil and leave out the garlic and onion, use only the green tops of the green onion, swap the honey for maple syrup, and look for a curry paste without garlic or onion. Canned coconut milk is portion-limited, so check the Monash app for the serving size. The page has no recipe card: the time and servings are estimates, and the oil amount isn't given."
   }
 ];
 
