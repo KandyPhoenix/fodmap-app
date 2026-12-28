@@ -121,6 +121,12 @@ The scraper is good but not perfect. Read what it produced:
 - **Ingredient splits.** `{qty, item}` should read naturally. Watch for a
   quantity swallowing part of the ingredient name.
 - **Steps.** Should be discrete actions, not one wall of text.
+- **Photo.** Every recipe with a source page gets an `image`. The scraper fills
+  it from the page's recipe data, but a recipe you build by hand (no recipe
+  data on the page, a batch script, a fill-in) has none unless you add it:
+  use the page's share image (`og:image`), check the link loads and shows the
+  dish, and set `"image": "<url>"`. If the site blocks the lookup, say so in
+  the report instead of shipping silently without a photo.
 - **Name.** Strip web-clipper junk — trailing site names (`… at
   www.foodnetwork.com`), stray `~` or `!`, "Best Ever" SEO padding.
 - **Emoji and category** are guesses from the title. Fix them if wrong.
@@ -231,7 +237,7 @@ size). Mention the recipe count so she can see it took.
   a clip can never race the meal planner. `clip.html` writes it, `inbox.js`
   reads it.
 - Recipe shape: `{ id, name, emoji, category, time, serves, difficulty, tags,
-  source, added, ingredients: [{qty, item}], steps: [string], fodmapNote }`
+  source, image, added, ingredients: [{qty, item}], steps: [string], fodmapNote }`
 - `category` is one of `breakfast` `lunch` `dinner` `snacks` `desserts` `sides`.
 - `added` (`YYYY-MM-DD`) is what puts it under the 🆕 Newest filter — don't omit it.
 - Strip tracking parameters (`?fbclid=…`) from `source` before saving.

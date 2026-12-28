@@ -2813,6 +2813,7 @@ const ADDED_RECIPES = [
           "baking"
       ],
       "source": "https://itsbrunchoklock.com/brown-butter-banana-bread-chocolate-chip-cookies/",
+      "image": "https://i0.wp.com/itsbrunchoklock.com/wp-content/uploads/2025/07/IMG_5421.jpg?fit=900%2C1200&ssl=1",
       "added": "2026-12-02",
       "ingredients": [
           {
@@ -2981,6 +2982,7 @@ const ADDED_RECIPES = [
       "gluten-free"
     ],
     "source": "https://minimalistbaker.com/baked-sweet-potato-chips/",
+    "image": "https://minimalistbaker.com/wp-content/uploads/2012/11/Baked-Sweet-Potato-Chips-Minimalist-Baker1.jpg",
     "added": "2026-12-24",
     "ingredients": [
       {
@@ -3020,6 +3022,7 @@ const ADDED_RECIPES = [
       "baking"
     ],
     "source": "https://magazine.lmu.edu/articles/oatmeal-raisin-cookies/",
+    "image": "https://magazine.lmu.edu/content/uploads/2024/03/Oatmeal-Raisin-Cookies.jpeg",
     "added": "2026-12-24",
     "ingredients": [
       {
@@ -3096,6 +3099,7 @@ const ADDED_RECIPES = [
       "baking"
     ],
     "source": "https://lindsayferro.substack.com/p/truly-incredible-chocolate-chip-cookies",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/9f972327-e8be-40e0-b17d-8c3825996160_512x512.jpeg",
     "added": "2026-12-26",
     "ingredients": [
       {
