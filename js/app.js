@@ -24261,6 +24261,58 @@
     if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
   })();
 
+  // ── Hand-off from The Dashboard (Kandy's planner page in Claude) ──
+  // A link like  #plan-dinner=2026-12-28&text=Salmon%20and%20veggies  (or &id=<recipe id>)
+  // plans that dinner here, so a dinner typed into The Dashboard lands in both places.
+  // It only writes after the first cloud sync has succeeded on this device. Writing
+  // earlier would stamp this device as the newest copy and could push an older meal
+  // plan over the cloud one.
+  (() => {
+    const KEY = 'fodmapPlanDinner';
+    const hit = /^#plan-dinner=(\d{4}-\d{2}-\d{2})&(id|text)=(.+)$/.exec(location.hash || '');
+    if (hit) {
+      try { sessionStorage.setItem(KEY, JSON.stringify({ date: hit[1], kind: hit[2], val: decodeURIComponent(hit[3]).trim().slice(0, 120) })); } catch (e) {}
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    let job = null;
+    try { job = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
+    if (!job || !job.date || !job.val) return;
+    const day = new Date(job.date + 'T12:00:00');
+    if (isNaN(day)) { try { sessionStorage.removeItem(KEY); } catch (e) {} return; }
+    const label = day.toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
+    let done = false;
+    const finish = msg => { done = true; try { sessionStorage.removeItem(KEY); } catch (e) {} showToast(msg); };
+    const apply = ok => {
+      if (done) return;
+      // The first pull is about to reload the page: leave the job for the next load.
+      if (window.fodmapReloading) return;
+      if (!ok) { finish('Not added here: Our Table could not reach its cloud copy on this device. Open it where you are signed in and add ' + label + "'s dinner there."); return; }
+      meals = loadMeals();
+      const norm = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      const all = getAllRecipes();
+      let recipe = null;
+      if (job.kind === 'id') recipe = all.find(r => r.id === resolveRecipeId(job.val)) || null;
+      else { const want = norm(job.val); recipe = all.find(r => norm(r.name) === want) || null; }
+      if (job.kind === 'id' && !recipe) { finish('That recipe was not found, so nothing was planned.'); return; }
+      const main = recipe ? { type: 'recipe', id: recipe.id } : { type: 'custom', text: job.val };
+      if (!recipe && typeof estimateMealNutrition === 'function') {
+        const g = estimateMealNutrition(job.val);
+        if (g) main.nut = { cal: g.cal, protein: g.protein, fiber: g.fiber };
+      }
+      setSlotMain(job.date + '-dinner', main);
+      saveMeals();
+      const monday = d => { const x = new Date(d); x.setHours(12, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };
+      weekOffset = Math.round((monday(day) - monday(new Date())) / 6048e5);
+      const tab = document.querySelector('[data-view="planner"]');
+      if (currentView !== 'planner' && tab) tab.click();
+      renderPlanner();
+      finish('Dinner planned for ' + label + ': ' + (recipe ? recipe.name : job.val));
+    };
+    document.addEventListener('fodmap-sync-ready', e => setTimeout(() => apply(!!(e.detail && e.detail.ok)), 0), { once: true });
+    // Cloud never answered (offline, blocked): say so instead of waiting forever.
+    window.addEventListener('load', () => setTimeout(() => apply(window.fodmapSyncReady === 'ok'), 15000), { once: true });
+  })();
+
 
 
 

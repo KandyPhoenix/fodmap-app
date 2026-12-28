@@ -162,7 +162,17 @@ const firebaseConfig = {
     } catch(e) {
       return;   // no session storage → the guard can't record itself, so never reload (a loop is worse than a partial first render)
     }
+    window.fodmapReloading = true;   // tells hand-offs (app.js #plan-dinner) to wait for the next load
     window.location.reload();
+  }
+
+  // True once the boot pull has reconciled this device with the cloud copy.
+  // Hand-offs that add data (see the #plan-dinner block in app.js) wait for it,
+  // so they never push an older local copy over newer cloud data.
+  let bootSyncOk = false;
+  function markSyncReady() {
+    window.fodmapSyncReady = bootSyncOk ? 'ok' : 'failed';
+    try { document.dispatchEvent(new CustomEvent('fodmap-sync-ready', { detail: { ok: bootSyncOk } })); } catch (e) {}
   }
 
   async function syncFromFirebase() {
@@ -175,7 +185,7 @@ const firebaseConfig = {
       if (!snap.exists) {
         setLocalMtime(Date.now());
         await pushLocal();
-        setSyncStatus('synced');
+        setSyncStatus('synced'); bootSyncOk = true;
         return;
       }
 
@@ -192,7 +202,7 @@ const firebaseConfig = {
         setLocalMtime(Date.now());
         await pushLocal();
         if (typeof window.fodmapRefresh === 'function') window.fodmapRefresh();
-        setSyncStatus('synced');
+        setSyncStatus('synced'); bootSyncOk = true;
         reloadIfNewKeys(before, merged);
         return;
       }
@@ -209,7 +219,7 @@ const firebaseConfig = {
       } else if (localModified > remoteModified) {
         await pushLocal();                     // local is newer — push it up
       }
-      setSyncStatus('synced');
+      setSyncStatus('synced'); bootSyncOk = true;
     } catch(e) {
       console.warn('FODMAP sync pull failed:', e);
       if (window.FBSignIn) FBSignIn.onError(e);   // rules locked → offer sign-in
@@ -263,11 +273,12 @@ const firebaseConfig = {
     if (window.FBSignIn) FBSignIn.init();
     // Finish an email-link sign-in first (no-op otherwise), then the normal boot.
     (window.FBSignIn ? FBSignIn.complete() : Promise.resolve())
-      .then(() => syncFromFirebase()).then(listenForRemoteChanges);
+      .then(() => syncFromFirebase()).then(listenForRemoteChanges).finally(markSyncReady);
     wireForceSync();
   } catch(e) {
     console.warn('Firebase init failed (offline?):', e);
     setSyncStatus('offline');
+    markSyncReady();
     wireForceSync();
   }
 })();
