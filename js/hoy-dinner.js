@@ -3,7 +3,7 @@
 //  https://houseofyumm.com/
 //
 //  Recipes from House of Yumm's Dinner, Main Dishes and 30-Minute categories
-//  that weren't already in the app (27 recipes). Each keeps its own source
+//  that weren't already in the app (47 recipes). Each keeps its own source
 //  link and its photo (linked from the source page). Ingredients come from
 //  each recipe card; the method is written in our own words.
 //
@@ -1924,6 +1924,1470 @@ const HOY_DINNER_RECIPES = [
       "Run a knife around the inside, turn the cup over onto a plate, and lift it off. Top with green onion and a drizzle of spicy mayo."
     ],
     "fodmapNote": "Not low-FODMAP as written — onion. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-one-pot-spinach-artichoke-mac-and-cheese",
+    "name": "One Pot Spinach and Artichoke Mac and Cheese",
+    "emoji": "🍽️",
+    "category": "dinner",
+    "time": "25 min",
+    "serves": 6,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/one-pot-spinach-artichoke-mac-and-cheese/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2014/11/Spinach-Artichoke-Mac-And-Cheese3550.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "8 oz",
+        "item": "elbow macaroni noodles"
+      },
+      {
+        "qty": "2 cups",
+        "item": "monterey Jack cheese, shredded"
+      },
+      {
+        "qty": "4 ounces",
+        "item": "Parmesan cheese, grated"
+      },
+      {
+        "qty": "1 (14 ounce can)",
+        "item": "artichoke hearts, drained and chopped"
+      },
+      {
+        "qty": "10 ounces",
+        "item": "frozen spinach, thawed and drained"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "milk"
+      },
+      {
+        "qty": "3 tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "pepper"
+      },
+      {
+        "qty": "to taste",
+        "item": "red pepper flake topping, optional"
+      },
+      {
+        "qty": "to taste",
+        "item": "Additional Parmesan cheese for topping, optional"
+      }
+    ],
+    "steps": [
+      "Boil the macaroni 10 to 12 minutes, until soft. Drain, return it to the pot, and turn the heat to low.",
+      "Stir in the milk, butter and both cheeses until melted and smooth.",
+      "Squeeze the spinach as dry as you can, then stir it in with the artichokes. Season with the salt and pepper.",
+      "Top with red pepper flakes and more Parmesan if you like."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — wheat, lactose, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-cilantro-lime-shrimp",
+    "name": "Cilantro Lime Shrimp",
+    "emoji": "🍤",
+    "category": "dinner",
+    "time": "12 min",
+    "serves": 2,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/cilantro-lime-shrimp/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2024/06/Cilantro-Lime-Shrimp-5.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "½ pound",
+        "item": "shrimp, raw"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "extra virgin olive oil"
+      },
+      {
+        "qty": "1 clove",
+        "item": "minced garlic"
+      },
+      {
+        "qty": "⅛ tsp",
+        "item": "sea salt"
+      },
+      {
+        "qty": "⅛ tsp",
+        "item": "cumin"
+      },
+      {
+        "qty": "to taste",
+        "item": "Juice from 1/2 lime"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "cilantro, chopped"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a skillet over medium heat. Toss the shrimp with the salt and cumin.",
+      "Cook the shrimp 3 to 4 minutes, until pink, in batches if needed so the pan isn't crowded.",
+      "Add the garlic for the last 30 seconds of the final batch.",
+      "Off the heat, return all the shrimp to the pan, squeeze the lime over, and toss with the cilantro."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — garlic. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-baja-fish-tacos",
+    "name": "Baja Fish Tacos",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "35 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/baja-fish-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2023/07/Baja-Fish-Tacos-7.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 pound",
+        "item": "mahi mahi"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "cornstarch"
+      },
+      {
+        "qty": "½ cup",
+        "item": "all purpose flour"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "baking powder"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "chili powder"
+      },
+      {
+        "qty": "½ cup",
+        "item": "beer, cold (use a light beer)"
+      },
+      {
+        "qty": "8",
+        "item": "white corn tortillas"
+      },
+      {
+        "qty": "to taste",
+        "item": "cabbage, or use our Fish Taco Slaw"
+      },
+      {
+        "qty": "½ cup",
+        "item": "pico de gallo"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "queso fresco, crumbled"
+      },
+      {
+        "qty": "½ cup",
+        "item": "mayonnaise"
+      },
+      {
+        "qty": "½ cup",
+        "item": "sour cream"
+      },
+      {
+        "qty": "2 teaspoons",
+        "item": "hot sauce"
+      },
+      {
+        "qty": "2 teaspoons",
+        "item": "lime juice, freshly squeezed"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt to taste"
+      }
+    ],
+    "steps": [
+      "Stir the mayonnaise and sour cream until smooth, then add the hot sauce, lime juice and garlic powder. Salt to taste and chill.",
+      "Set a wire rack over a baking sheet. Heat about 1/2 inch of frying oil in a heavy pot over high heat until it shimmers, about 375°F.",
+      "Put the cornstarch in a small bowl. In another bowl, mix the flour, baking powder, salt and chili powder, then stir in the cold beer just until combined.",
+      "Cut the fish into strips about 1/2 inch by 2 to 3 inches and pat dry. Dredge in cornstarch, shake off the extra, then dip in the batter.",
+      "Fry in batches about 2 minutes, turn, and fry 1 to 2 minutes more. Drain on the rack.",
+      "Warm the tortillas until pliable. Fill with cabbage, fish, pico de gallo and queso fresco, and drizzle with the sauce."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — garlic, wheat, lactose, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-grilled-fish-tacos",
+    "name": "Grilled Fish Tacos",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "50 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/grilled-fish-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2023/07/Grilled-Fish-Tacos-10.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 pound",
+        "item": "cod"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "extra virgin olive oil"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "chili powder"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "onion powder"
+      },
+      {
+        "qty": "1 cup",
+        "item": "sour cream"
+      },
+      {
+        "qty": "⅓ cup",
+        "item": "cilantro"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "lime juice, freshly squeezed"
+      },
+      {
+        "qty": "1 clove",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "to taste",
+        "item": "corn tortillas"
+      },
+      {
+        "qty": "to taste",
+        "item": "shredded cabbage"
+      },
+      {
+        "qty": "to taste",
+        "item": "Cotija Cheese, crumbled (or queso fresco)"
+      },
+      {
+        "qty": "to taste",
+        "item": "avocado, sliced"
+      }
+    ],
+    "steps": [
+      "Blend the sour cream, cilantro, lime juice, minced garlic and 1/4 tsp salt until smooth. Chill at least 30 minutes.",
+      "Heat the grill to 400 to 425°F. Mix the chili powder, cumin, 1/4 tsp salt, garlic powder and onion powder.",
+      "Cut the cod into pieces about 2 by 3 inches, rub with the olive oil, and coat with the seasoning.",
+      "Oil the grates. Grill uncovered 3 to 4 minutes, flip once the fish releases easily, and cook 2 to 3 minutes more, to 130 to 135°F inside.",
+      "Flake into large chunks. Warm the tortillas and fill with cabbage, fish and avocado, then top with cotija and the cilantro cream."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, wheat, lactose, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-smoked-carnitas",
+    "name": "Smoked Carnitas",
+    "emoji": "🍽️",
+    "category": "dinner",
+    "time": "16 hr 15 min",
+    "serves": 8,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/smoked-carnitas/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2023/04/Smoked-Carnitas-8.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "3-4 pound",
+        "item": "pork roast, pork butt"
+      },
+      {
+        "qty": "1",
+        "item": "orange, juiced"
+      },
+      {
+        "qty": "1",
+        "item": "lime, juiced"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "avocado oil"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "½ bunch",
+        "item": "cilantro, chopped"
+      },
+      {
+        "qty": "1",
+        "item": "jalapeno, seeds and membranes removed, chopped"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "cumin"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "coriander"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "mexican oregano"
+      },
+      {
+        "qty": "3 cloves",
+        "item": "garlic, smashed"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "cumin"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "coriander"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "granulated garlic"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "granulated onion"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "coarse ground black pepper"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "mild chili powder"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "avocado oil"
+      },
+      {
+        "qty": "1",
+        "item": "orange, juiced"
+      },
+      {
+        "qty": "1",
+        "item": "lime, juiced"
+      },
+      {
+        "qty": "2",
+        "item": "bay leaves"
+      }
+    ],
+    "steps": [
+      "Mix the juice of 1 orange and 1 lime with 1/4 cup avocado oil, 1 tsp salt, the cilantro, jalapeño, 1/2 tsp each cumin, coriander and oregano, and the smashed garlic. Marinate the pork in it overnight in the refrigerator.",
+      "Heat the smoker to 225°F. Take the pork out of the marinade and pat it dry.",
+      "Mix the rub: 1 tsp each cumin, coriander, granulated garlic, granulated onion and salt, the pepper and the chili powder. Coat the pork with 1 tbsp oil and press the rub on.",
+      "Smoke directly on the grates 5 to 6 hours, until it reaches 160°F inside.",
+      "Move the pork to a foil pan or cast-iron skillet with the juice of the second orange and lime and the bay leaves. Cover with foil.",
+      "Finish at 350°F, in the smoker or the oven, until it reaches 203°F inside. Rest, covered, 30 minutes.",
+      "Shred onto a baking sheet, drizzle with some of the braising liquid, and broil 4 to 5 minutes, until the edges crisp."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-mexican-gorditas",
+    "name": "Mexican Gorditas",
+    "emoji": "🍽️",
+    "category": "dinner",
+    "time": "1 hr 15 min",
+    "serves": 8,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/mexican-gorditas/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2023/02/Gorditas-7.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 cups",
+        "item": "masa harina"
+      },
+      {
+        "qty": "¾ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "baking powder"
+      },
+      {
+        "qty": "2 tablespoons",
+        "item": "lard, butter or oil"
+      },
+      {
+        "qty": "1½-2 cups",
+        "item": "warm water"
+      }
+    ],
+    "steps": [
+      "Mix the masa harina, salt and baking powder. Work in the lard with a fork until it looks like coarse meal.",
+      "Stir in 1 cup of the warm water, then add more a little at a time until the dough forms a smooth ball that doesn't stick to your hands. Cover and rest 30 minutes.",
+      "Divide into 8 balls, about 3 oz each, and press each into a round a little over 1/4 inch thick.",
+      "Cook on a comal or skillet over medium-high heat 3 to 4 minutes per side, until brown spots form.",
+      "Slit each one along one edge with a serrated knife to make a pocket, without cutting all the way through. If the middle is doughy, cook them a little longer.",
+      "Keep warm under a towel or foil, then stuff with your filling."
+    ],
+    "fodmapNote": "Nothing obviously high-FODMAP in the ingredient list, but check it against your own tolerances."
+  },
+  {
+    "id": "fam-hoy-potato-tacos",
+    "name": "Crispy Potato Tacos (Tacos de Papa)",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "30 min",
+    "serves": 12,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/potato-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2023/01/potato-tacos-1-7.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 pound",
+        "item": "potatoes"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "chili powder"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "butter"
+      },
+      {
+        "qty": "2 cups",
+        "item": "shredded cheese"
+      },
+      {
+        "qty": "12",
+        "item": "corn tortillas"
+      },
+      {
+        "qty": "2 tablespoons",
+        "item": "avocado oil"
+      },
+      {
+        "qty": "to taste",
+        "item": "guacamole"
+      },
+      {
+        "qty": "to taste",
+        "item": "salsa"
+      },
+      {
+        "qty": "to taste",
+        "item": "sour cream"
+      },
+      {
+        "qty": "to taste",
+        "item": "cilantro"
+      }
+    ],
+    "steps": [
+      "Scrub the potatoes, cut into 1-inch chunks, and boil until fork-tender. Drain and return to the pot.",
+      "Mash with the salt, paprika, chili powder and garlic powder. Stir in the butter and some of the cheese until smooth and spreadable.",
+      "Heat a skillet or comal over medium heat with a drizzle of the oil. Lay in tortillas, swirling to coat the bottoms in oil.",
+      "Spread 2 to 3 tbsp of potato on half of each tortilla and top with cheese. When the tortilla starts to crisp, fold it over and press.",
+      "Fry until golden and crisp on both sides. Repeat in batches, adding oil as needed.",
+      "Serve warm with guacamole, salsa, sour cream and cilantro."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — garlic, wheat, lactose. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-chicken-street-tacos",
+    "name": "Chicken Street Tacos",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "2 hr 30 min",
+    "serves": 8,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/chicken-street-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2020/05/Grilled-Chicken-Street-Tacos-7.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 lbs",
+        "item": "chicken, thighs, boneless and skinless"
+      },
+      {
+        "qty": "20",
+        "item": "corn tortillas"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "lime juice, freshly squeezed"
+      },
+      {
+        "qty": "6",
+        "item": "fl oz. pineapple juice"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "cilantro, diced"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "worcestershire sauce"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "apple cider vinegar"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "oil, avocado, extra virgin olive oil, or vegetable oil"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "chili powder"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "ground black pepper"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "white onion, diced"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "cilantro, diced"
+      }
+    ],
+    "steps": [
+      "Whisk the lime juice, pineapple juice, 1/4 cup cilantro, garlic, Worcestershire, vinegar, oil, chili powder, cumin, pepper and salt. Marinate the chicken in it, covered and chilled, 2 to 4 hours. Longer makes it mushy.",
+      "Heat the grill to 425°F. Take the chicken out of the marinade and pat it dry.",
+      "Grill over direct heat 3 minutes per side, then move to indirect heat, cover, and cook 5 to 7 minutes more, until 160°F in the thickest part. Rest, then chop.",
+      "Warm the tortillas 15 to 20 seconds per side on a comal or skillet.",
+      "Stack two tortillas per taco, fill with chicken, and top with the white onion and remaining cilantro."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, packet mixes or sauces with onion and garlic powder, wheat. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-perfect-tex-mex-enchiladas",
+    "name": "Perfect Tex Mex Enchiladas (Any Filling)",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "30 min",
+    "serves": 6,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/perfect-tex-mex-enchiladas/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2020/02/How-to-make-Enchiladas-YT-3.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "16",
+        "item": "white corn tortillas"
+      },
+      {
+        "qty": "1/4 cup",
+        "item": "oil, vegetable or canola"
+      },
+      {
+        "qty": "16 ounces",
+        "item": "Tex-Mex chili gravy or enchilada sauce"
+      },
+      {
+        "qty": "4 ounces",
+        "item": "cheese, shredded"
+      }
+    ],
+    "steps": [
+      "Heat the oil in a small skillet over medium heat to about 350°F; it should bubble around a tortilla. Fry the tortillas one at a time, 10 to 15 seconds per side, and stack them on a plate.",
+      "Heat the oven to 350°F. Spread 1/4 cup of the sauce over the bottom of a 3-quart baking dish.",
+      "Dip or brush each tortilla with sauce, add about 2 tbsp of your filling, roll it up, and set it seam side down in the dish.",
+      "Pour the rest of the sauce over the enchiladas and top with the cheese.",
+      "Bake about 10 minutes, until the cheese melts and everything is hot."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — wheat. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-crispy-ground-turkey-tacos",
+    "name": "Crispy Ground Turkey Tacos",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "30 min",
+    "serves": 10,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/crispy-ground-turkey-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2025/02/Crispy-Ground-Turkey-Tacos-10.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1",
+        "item": "jalapeno, seeds and membranes removed"
+      },
+      {
+        "qty": "1 small",
+        "item": "avocado"
+      },
+      {
+        "qty": "½ bunch",
+        "item": "fresh cilantro"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "sour cream"
+      },
+      {
+        "qty": "½",
+        "item": "lime, juiced"
+      },
+      {
+        "qty": "¼ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "1 pound",
+        "item": "ground turkey"
+      },
+      {
+        "qty": "1½ teaspoons",
+        "item": "chili powder"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "¾ teaspoon",
+        "item": "salt"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "onion powder"
+      },
+      {
+        "qty": "½ teaspoon",
+        "item": "dried oregano"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "tomato paste"
+      },
+      {
+        "qty": "2 tablespoons",
+        "item": "water"
+      },
+      {
+        "qty": "3 tablespoons",
+        "item": "avocado oil"
+      },
+      {
+        "qty": "10",
+        "item": "white corn tortillas"
+      },
+      {
+        "qty": "8 ounces",
+        "item": "Monterey Jack cheese, grated"
+      },
+      {
+        "qty": "1 cup",
+        "item": "shredded lettuce"
+      },
+      {
+        "qty": "½ cup",
+        "item": "diced tomato"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "sour cream"
+      }
+    ],
+    "steps": [
+      "Blend the jalapeño, avocado, cilantro, garlic, 1/4 cup sour cream, lime juice and 1/4 tsp salt until smooth. Chill.",
+      "Heat the oven to 450°F and drizzle the avocado oil over a large baking sheet.",
+      "Brown the turkey in a skillet over medium heat, breaking it up. Stir in the chili powder, cumin, 3/4 tsp salt, garlic powder, onion powder and oregano, then the tomato paste and water, and cook 1 minute.",
+      "Warm the tortillas so they bend without cracking. Coat both sides of each in the oil on the sheet.",
+      "Fill each with cheese, 2 to 3 tbsp turkey and more cheese, and fold over.",
+      "Bake 8 to 10 minutes. If one pops open, fold it back once it softens. Serve with lettuce, tomato, sour cream and the avocado sauce."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, wheat, lactose. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-shrimp-and-grits",
+    "name": "Shrimp and Grits (House of Yumm)",
+    "emoji": "🍤",
+    "category": "dinner",
+    "time": "25 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/shrimp-and-grits/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2024/04/Shrimp-Grits-6.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 cups",
+        "item": "chicken broth"
+      },
+      {
+        "qty": "2 cups",
+        "item": "milk"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1 cup",
+        "item": "quick grits"
+      },
+      {
+        "qty": "1 cup",
+        "item": "sharp cheddar cheese, shredded"
+      },
+      {
+        "qty": "4 tbsp",
+        "item": "unsalted butter"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper to taste"
+      },
+      {
+        "qty": "4 slices",
+        "item": "bacon"
+      },
+      {
+        "qty": "1 pound",
+        "item": "raw medium shrimp, peeled and deveined"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper to taste"
+      },
+      {
+        "qty": "3 cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "cajun seasoning"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "fresh lemon juice, approximately 1/2 regular lemon"
+      },
+      {
+        "qty": "to taste",
+        "item": "green onion"
+      },
+      {
+        "qty": "to taste",
+        "item": "fresh parsley"
+      }
+    ],
+    "steps": [
+      "Bring the broth and milk to a simmer and stir in 1 tsp salt. Add the grits, cover, and cook on low 5 minutes. Uncover and cook 3 to 4 minutes more, stirring, until tender.",
+      "Off the heat, stir in the butter and cheddar until melted. Season, cover, and keep warm.",
+      "Cook the bacon in a skillet over medium heat until crisp, then set it aside.",
+      "Cook the shrimp in the bacon fat over medium-low heat about 2 minutes, flip, and cook 1 to 2 minutes more.",
+      "Stir in the Cajun seasoning, garlic and lemon juice, then the crumbled bacon. The shrimp take 4 to 6 minutes in all.",
+      "Serve the shrimp over the grits with green onion and parsley."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, lactose. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-hawaiian-grilled-cheese",
+    "name": "Hawaiian Grilled Cheese",
+    "emoji": "🍽️",
+    "category": "dinner",
+    "time": "10 min",
+    "serves": 2,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/hawaiian-grilled-cheese/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2014/04/hawaiian-001_550.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "4 slices",
+        "item": "bread"
+      },
+      {
+        "qty": "3 slices",
+        "item": "pineapple, fresh or canned"
+      },
+      {
+        "qty": "3 slices",
+        "item": "canadian bacon"
+      },
+      {
+        "qty": "½ cup",
+        "item": "Monterey Jack cheese, grated"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "butter, softened to room temperature"
+      },
+      {
+        "qty": "to taste",
+        "item": "oregano and parsley"
+      }
+    ],
+    "steps": [
+      "Butter one side of each slice of bread and sprinkle with oregano and parsley.",
+      "On the unbuttered side of two slices, layer the cheese, Canadian bacon and pineapple. Top with the other slices, buttered side up.",
+      "Cook on a griddle or skillet over low heat so the cheese melts as the bread toasts, flipping once."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — wheat. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-egg-salad",
+    "name": "Egg Salad",
+    "emoji": "🥗",
+    "category": "lunch",
+    "time": "30 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/egg-salad/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2024/03/Egg-Salad-7.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "6 large",
+        "item": "eggs"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "mayonnaise"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "dijon mustard"
+      },
+      {
+        "qty": "2 tablespoons",
+        "item": "fresh chives, minced"
+      },
+      {
+        "qty": "1 tablespoon",
+        "item": "fresh parsley, minced"
+      },
+      {
+        "qty": "2 teaspoons",
+        "item": "fresh dill, minced"
+      },
+      {
+        "qty": "1 teaspoon",
+        "item": "lemon juice, fresh"
+      },
+      {
+        "qty": "⅛ teaspoon",
+        "item": "sea salt"
+      },
+      {
+        "qty": "⅛ teaspoon",
+        "item": "pepper"
+      }
+    ],
+    "steps": [
+      "Simmer the eggs 15 minutes, then chill them in ice water 15 minutes.",
+      "Peel the eggs and chop into 1/4 to 1/2-inch pieces.",
+      "Stir in the mayonnaise, Dijon, chives, parsley, dill, lemon juice, salt and pepper.",
+      "Eat as is or in a sandwich."
+    ],
+    "fodmapNote": "Nothing obviously high-FODMAP in the ingredient list, but check it against your own tolerances."
+  },
+  {
+    "id": "fam-hoy-no-yeast-pizza-dough",
+    "name": "No Yeast Pizza Dough",
+    "emoji": "🍕",
+    "category": "sides",
+    "time": "20 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/no-yeast-pizza-dough/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2018/05/No-Yeast-Pizza-Dough-4.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 ¼ cups",
+        "item": "all purpose flour"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "baking powder"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1 cup",
+        "item": "milk"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "butter, room temperature"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 450°F and line a baking sheet with parchment.",
+      "Mix all the ingredients on low with a dough hook, or by hand, until a ball of dough forms.",
+      "Flour your hands and a rolling pin. Pat the dough into a ball on the sheet and roll it out about 1/4 inch thick.",
+      "Add sauce and toppings and bake 10 to 12 minutes."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — wheat, lactose. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-english-muffin-pizza",
+    "name": "English Muffin Pizzas",
+    "emoji": "🍕",
+    "category": "dinner",
+    "time": "26 min",
+    "serves": 12,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/english-muffin-pizza/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2024/01/english-muffin-pizzas-6.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "6",
+        "item": "English muffins"
+      },
+      {
+        "qty": "1 cup",
+        "item": "pizza sauce"
+      },
+      {
+        "qty": "2 cups",
+        "item": "whole milk mozzarella, grated"
+      },
+      {
+        "qty": "½ cup",
+        "item": "mini pepperoni"
+      },
+      {
+        "qty": "4 ounces",
+        "item": "baby bella mushrooms, sliced"
+      },
+      {
+        "qty": "½",
+        "item": "green bell pepper, diced"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "sliced black olives"
+      },
+      {
+        "qty": "to taste",
+        "item": "fresh basil, diced"
+      },
+      {
+        "qty": "to taste",
+        "item": "grated parmesan, for serving"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Split the English muffins and set them cut side up on a baking sheet.",
+      "Bake 8 minutes, until the edges start to turn golden.",
+      "Spread with pizza sauce, add the mozzarella, and top with the pepperoni, mushrooms, bell pepper and olives, or whatever each person likes.",
+      "Bake 8 to 10 minutes more, until the cheese is fully melted. Finish with Parmesan and basil."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — lactose, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-breakfast-tacos",
+    "name": "Breakfast Tacos",
+    "emoji": "🌮",
+    "category": "breakfast",
+    "time": "25 min",
+    "serves": 6,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/breakfast-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2022/02/Breakfast-Tacos-8.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "3 tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1 lb",
+        "item": "russet potatoes, diced"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "paprika"
+      },
+      {
+        "qty": "6",
+        "item": "eggs"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "milk"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "black pepper"
+      },
+      {
+        "qty": "6 slices",
+        "item": "bacon"
+      },
+      {
+        "qty": "6",
+        "item": "flour tortillas"
+      },
+      {
+        "qty": "to taste",
+        "item": "cheddar cheese, shredded"
+      },
+      {
+        "qty": "to taste",
+        "item": "Grape tomatoes, sliced"
+      },
+      {
+        "qty": "to taste",
+        "item": "Cilantro, diced"
+      },
+      {
+        "qty": "to taste",
+        "item": "salsa"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a large skillet over medium heat. Cook the potatoes with 1/2 tsp salt and the paprika 8 to 10 minutes, stirring only now and then, until tender and crisp outside. Set aside.",
+      "Cook the bacon in the same skillet 5 to 7 minutes, until crisp. Drain and cut the slices in half.",
+      "Beat the eggs with the milk, 1/4 tsp salt and the pepper, and scramble them in a small nonstick skillet.",
+      "Fill the tortillas with potatoes, bacon and eggs. Top with cheddar, tomatoes, cilantro and salsa."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — wheat, lactose. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-grilled-shrimp-skewers",
+    "name": "Grilled Shrimp Skewers",
+    "emoji": "🍤",
+    "category": "dinner",
+    "time": "30 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/grilled-shrimp-skewers/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2020/04/Grilled-Shrimp-4.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 lb",
+        "item": "medium or large shrimp, deveined and peeled"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "avocado oil, or extra virgin olive oil"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "fresh lime juice"
+      },
+      {
+        "qty": "4 cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "soy sauce"
+      },
+      {
+        "qty": "⅛ tsp",
+        "item": "chili powder"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "cilantro, chopped"
+      }
+    ],
+    "steps": [
+      "Heat the grill to 350 to 450°F. Soak wooden skewers in water if using.",
+      "Whisk the oil, lime juice, garlic, honey, soy sauce, chili powder and cilantro. Set 2 tbsp aside.",
+      "Toss the shrimp in the rest and let stand 15 minutes, then thread onto skewers.",
+      "Grill over direct heat 3 to 4 minutes per side, brushing with the reserved marinade, until pink and opaque. Watch for flare-ups from drips."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — garlic, honey or HFCS. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-hummus-flatbread-pizza",
+    "name": "Hummus Flatbread Pizza",
+    "emoji": "🍕",
+    "category": "dinner",
+    "time": "45 min",
+    "serves": 2,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/hummus-flatbread-pizza/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2018/01/Hummus-Flat-Bread-Pizza2.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1",
+        "item": "naan bread"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "extra virgin olive oil"
+      },
+      {
+        "qty": "1 clove",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "hummus"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "spring mix and spinach salad blend"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "cherry tomatoes, halved"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "Kalamata olives, halved"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "feta, crumbled"
+      },
+      {
+        "qty": "to taste",
+        "item": "Red onion, sliced"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "garlic roasted chickpeas, from step 2"
+      },
+      {
+        "qty": "1 (14 ounce)",
+        "item": "garbanzo beans, drained and rinsed"
+      },
+      {
+        "qty": "½ tbsp",
+        "item": "extra virgin olive oil"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "¼ tsp",
+        "item": "salt"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Pat the drained garbanzo beans dry, toss with 1/2 tbsp olive oil, the garlic powder and salt, and spread in a single layer on a parchment-lined sheet.",
+      "Roast 25 to 30 minutes, stirring every 10 minutes, until crisp.",
+      "Lower the oven to 350°F. Brush the naan with 1 tsp olive oil, scatter on the minced garlic, and warm 10 minutes.",
+      "Spread with the hummus and top with the salad mix, tomatoes, olives, feta, red onion and 1/4 cup of the roasted chickpeas."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, wheat, legumes. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-chili-lime-chicken-salad",
+    "name": "Chili Lime Chicken Salad",
+    "emoji": "🍲",
+    "category": "lunch",
+    "time": "2 hr 30 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/chili-lime-chicken-salad/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2016/04/Chili-Lime-Chicken-Salad-3.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 lbs",
+        "item": "chicken breasts"
+      },
+      {
+        "qty": "½ cup",
+        "item": "lime juice"
+      },
+      {
+        "qty": "to taste",
+        "item": "zest of 2 limes"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "cilantro, roughly chopped"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "chili powder"
+      },
+      {
+        "qty": "to taste",
+        "item": "Lettuce"
+      },
+      {
+        "qty": "to taste",
+        "item": "Tomato"
+      },
+      {
+        "qty": "to taste",
+        "item": "Avocado"
+      },
+      {
+        "qty": "to taste",
+        "item": "Avocado Ranch Dressing"
+      }
+    ],
+    "steps": [
+      "Trim the chicken and slice each breast in half lengthwise so it is thinner.",
+      "Mix the lime juice, zest, olive oil, cilantro, garlic, honey, salt and chili powder. Coat the chicken, cover, and refrigerate at least 2 hours or overnight.",
+      "Cook the chicken in a hot pan over medium heat 5 to 7 minutes per side, until cooked through. Leave it longer to blacken if you like.",
+      "Rest a couple of minutes, then slice.",
+      "Layer lettuce, chicken, tomato and avocado, and drizzle with avocado ranch or another dressing."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — garlic, honey or HFCS. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-grilled-cheese-animal-style",
+    "name": "Grilled Cheese Animal Style",
+    "emoji": "🍽️",
+    "category": "dinner",
+    "time": "20 min",
+    "serves": 2,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/grilled-cheese-animal-style/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2025/05/grilled-cheese-animal-style-17.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "⅓ cup",
+        "item": "mayonnaise"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "ketchup"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "white vinegar"
+      },
+      {
+        "qty": "2 tsp",
+        "item": "sugar"
+      },
+      {
+        "qty": "2 tsp",
+        "item": "sweet pickle relish"
+      },
+      {
+        "qty": "2 tsp",
+        "item": "onion, minced"
+      },
+      {
+        "qty": "½ cup",
+        "item": "onion, diced"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "soy sauce"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": "4 slices",
+        "item": "white bread"
+      },
+      {
+        "qty": "4 slices",
+        "item": "American cheese singles"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "butter"
+      }
+    ],
+    "steps": [
+      "Stir the mayonnaise, ketchup, vinegar, sugar, relish and minced onion together for the sauce.",
+      "Melt 1 tbsp butter in a small saucepan over medium heat and cook the diced onion with the soy sauce until soft.",
+      "Butter one side of each slice of bread with the remaining butter. Set the bread butter side down in a skillet over medium-low heat and top half the slices with cheese.",
+      "When the cheese melts, add half the onions and some sauce to each, then close with the toasted plain slices. Makes 2 sandwiches."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, wheat. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
   }
 ];
 
