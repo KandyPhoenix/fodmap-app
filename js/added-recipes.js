@@ -3181,6 +3181,111 @@ const ADDED_RECIPES = [
     ],
     "fodmapNote": "Not low-FODMAP as written. All-purpose wheat flour has fructans, and the three chocolates add up (milk chocolate carries lactose). The nut choice matters: walnuts or macadamias are low-FODMAP, almonds are fine only in small amounts, and cashews and pistachios are high-FODMAP, so skip those two. For a lower-FODMAP batch, use a gluten-free 1:1 flour blend, pick walnuts, and swap the milk chocolate chips for more dark chocolate. Butter, the sugars and the spices are generally fine. Keep it to 1 cookie and check the Monash app for chocolate serving sizes. The post doesn't say how many it makes; 16 is an estimate from golf-ball-size cookies."
   },
+  {
+    "id": "fam-add-caviar-service-with-blinis",
+    "name": "Caviar Service with Blinis and Toppings",
+    "emoji": "🥂",
+    "category": "snacks",
+    "time": "20 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "added",
+      "appetizer",
+      "caviar",
+      "seafood",
+      "party"
+    ],
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "1 to 2 oz",
+        "item": "caviar, kept very cold"
+      },
+      {
+        "qty": "16 to 20",
+        "item": "mini blinis (buckwheat pancakes), warmed"
+      },
+      {
+        "qty": "4 slices",
+        "item": "white bread, crusts off, cut into toast points"
+      },
+      {
+        "qty": "4 slices",
+        "item": "brioche, toasted and cut into small squares"
+      },
+      {
+        "qty": "2 cups",
+        "item": "plain kettle-cooked potato chips"
+      },
+      {
+        "qty": "8",
+        "item": "baby gold potatoes, boiled and halved"
+      },
+      {
+        "qty": "8",
+        "item": "mini potato pancakes (latkes), optional"
+      },
+      {
+        "qty": "1",
+        "item": "cucumber, sliced into thick rounds"
+      },
+      {
+        "qty": "1/2 cup",
+        "item": "crème fraîche"
+      },
+      {
+        "qty": "1/2 cup",
+        "item": "sour cream"
+      },
+      {
+        "qty": "4 tbsp",
+        "item": "unsalted butter, softened"
+      },
+      {
+        "qty": "3",
+        "item": "hard-boiled eggs, whites and yolks chopped separately"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "chives, finely snipped"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "red onion or shallot, very finely minced"
+      },
+      {
+        "qty": "1",
+        "item": "lemon, cut into wedges"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "capers, drained"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "fresh dill sprigs"
+      },
+      {
+        "qty": "4 oz",
+        "item": "smoked salmon, optional"
+      },
+      {
+        "qty": "4",
+        "item": "eggs, soft-scrambled just before serving, optional"
+      }
+    ],
+    "steps": [
+      "Keep the caviar in the coldest part of the refrigerator until the last minute. Set the tin in a bowl of crushed ice to serve.",
+      "Boil the baby potatoes in salted water until tender, 12 to 15 minutes. Drain, cool slightly, and halve.",
+      "Chop the egg whites and yolks separately. Mince the onion, snip the chives, and cut the lemon. Put each topping in its own small bowl with the crème fraîche, sour cream, butter, capers and dill.",
+      "Warm the blinis in a 300°F oven for about 5 minutes, wrapped in foil. Toast the bread and brioche.",
+      "Arrange the blinis, toasts, chips, potatoes, latkes and cucumber around the caviar.",
+      "To eat, spread a base with crème fraîche or butter, add a small spoonful of caviar, and finish with egg, chives or onion and a squeeze of lemon.",
+      "Use a mother-of-pearl, bone, wood or plastic spoon. Metal can give caviar an off taste."
+    ],
+    "fodmapNote": "Not low-FODMAP as written. Blinis, toast points and brioche contain wheat, red onion and shallot are high in fructans, and crème fraîche and sour cream carry lactose in larger amounts. For a low-FODMAP board: serve the caviar on plain potato chips, boiled potatoes, cucumber or egg; use chives instead of onion; keep sour cream to a small dollop or use lactose-free; and choose all-buckwheat or gluten-free blinis. Butter, eggs, lemon, capers, dill and plain smoked salmon are low-FODMAP. Plain caviar is fish roe with almost no carbohydrate, but check the Monash app, because a rating for caviar itself could not be confirmed. Written for the app, not taken from a recipe site, so there is no source link or photo."
+  },
 ];
 
 // Add to the family collection, skipping any id already present.
