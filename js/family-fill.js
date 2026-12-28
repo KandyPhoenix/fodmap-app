@@ -881,6 +881,41 @@ const FAMILY_FILL = {
     note: 'Five separate upgrades from the saved page — use one, or stack all five. Strain before using in soup.',
   },
 
+  // The saved link was cut short, so import never fetched it and the card fell
+  // back to a title-derived guess (fettuccine, heavy cream, mozzarella). This is
+  // the Delish recipe itself: tortellini and half-and-half. Delish blocks our
+  // fetch, so ingredients were checked against two recipe-saver copies of it.
+  'fam-c-best-cheesy-chicken-alfredo-soup---how-t': {
+    name: 'Cheesy Chicken Alfredo Soup',
+    emoji: '🍲',
+    time: '55 min',
+    serves: 4,
+    ingredients: [
+      { qty: '2 tbsp', item: 'butter' },
+      { qty: '1 lb', item: 'chicken breasts' },
+      { qty: 'to taste', item: 'kosher salt' },
+      { qty: 'to taste', item: 'freshly ground black pepper' },
+      { qty: '1 large', item: 'onion, diced' },
+      { qty: '3 cloves', item: 'garlic, minced' },
+      { qty: '1/4 cup', item: 'all-purpose flour' },
+      { qty: '4 cups', item: 'low-sodium chicken broth' },
+      { qty: '1 cup', item: 'half-and-half' },
+      { qty: '9 oz', item: 'tortellini' },
+      { qty: '2 tsp', item: 'crushed red pepper flakes' },
+      { qty: '', item: 'fresh basil, for garnish' },
+    ],
+    steps: [
+      'Melt the butter in a large pot over medium-high heat. Add the chicken and cook about 6 minutes per side, until golden and cooked through. Season with salt and pepper, set it aside to cool, then dice it.',
+      'In the same pot, cook the onion about 6 minutes, until soft and golden. Add the garlic and cook 1 minute more.',
+      'Sprinkle in the flour and whisk 2 to 3 minutes, until golden.',
+      'Pour in the broth and half-and-half. Simmer about 15 minutes, until thickened.',
+      'Add the tortellini and cook about 10 minutes, until al dente.',
+      'Stir the diced chicken back in. Season with the red pepper flakes, salt and pepper.',
+      'Ladle into bowls and top with fresh basil.',
+    ],
+    note: 'This is the Delish recipe the card was saved from; the earlier version here was a guess from the title. Not low-FODMAP as written: onion and garlic (fructans), wheat flour, tortellini (wheat, plus a cheese filling) and half-and-half (lactose). For low-FODMAP: cook in garlic-infused oil and use green onion tops instead of onion and garlic, thicken with a gluten-free flour blend, use lactose-free half-and-half or cream, swap in a gluten-free pasta, and check the broth label for onion and garlic. The 2 tsp of red pepper flakes is as written and makes it spicy; start with less.',
+  },
+
   // ══ WEB CLIPS — saved pages that were roundups, not single recipes ══
   //  Each card now holds one cookable recipe from that topic; the note says
   //  where it came from and the original collection link is kept.
