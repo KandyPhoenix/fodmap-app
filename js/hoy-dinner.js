@@ -3,7 +3,7 @@
 //  https://houseofyumm.com/
 //
 //  Recipes from House of Yumm's Dinner, Main Dishes and 30-Minute categories
-//  that weren't already in the app (47 recipes). Each keeps its own source
+//  that weren't already in the app (49 recipes). Each keeps its own source
 //  link and its photo (linked from the source page). Ingredients come from
 //  each recipe card; the method is written in our own words.
 //
@@ -611,7 +611,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt to taste"
+        "item": "salt"
       },
       {
         "qty": "10",
@@ -1438,7 +1438,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt and pepper to taste"
+        "item": "salt and pepper"
       },
       {
         "qty": "4 slices",
@@ -1769,7 +1769,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt and pepper to taste"
+        "item": "salt and pepper"
       },
       {
         "qty": "3",
@@ -2129,7 +2129,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt to taste"
+        "item": "salt"
       }
     ],
     "steps": [
@@ -2759,7 +2759,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt and pepper to taste"
+        "item": "salt and pepper"
       },
       {
         "qty": "4 slices",
@@ -2771,7 +2771,7 @@ const HOY_DINNER_RECIPES = [
       },
       {
         "qty": "to taste",
-        "item": "salt and pepper to taste"
+        "item": "salt and pepper"
       },
       {
         "qty": "3 cloves",
@@ -3263,7 +3263,7 @@ const HOY_DINNER_RECIPES = [
         "item": "lime juice"
       },
       {
-        "qty": "to taste",
+        "qty": "",
         "item": "zest of 2 limes"
       },
       {
@@ -3388,6 +3388,269 @@ const HOY_DINNER_RECIPES = [
       "When the cheese melts, add half the onions and some sauce to each, then close with the toasted plain slices. Makes 2 sandwiches."
     ],
     "fodmapNote": "Not low-FODMAP as written — onion, wheat. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-spicy-lamb-tacos",
+    "name": "Spicy Lamb Tacos with Mojito Slaw and Cucumber Salsa",
+    "emoji": "🌮",
+    "category": "dinner",
+    "time": "26 min",
+    "serves": 4,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/spicy-lamb-tacos/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2016/05/Spicy-Lamb-Tacos-9.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "2 lbs",
+        "item": "lamb shoulder chop"
+      },
+      {
+        "qty": "1 packet",
+        "item": "spicy habanero BBQ dry rub mix"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "mayonnaise"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "sugar"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "vinegar"
+      },
+      {
+        "qty": "1½ tsp",
+        "item": "lime juice"
+      },
+      {
+        "qty": "",
+        "item": "zest of 1 lime"
+      },
+      {
+        "qty": "2 cups",
+        "item": "coleslaw mix, chopped cabbage mix"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "mint, chopped"
+      },
+      {
+        "qty": "1",
+        "item": "cucumber diced"
+      },
+      {
+        "qty": "½ cup",
+        "item": "red onion, diced"
+      },
+      {
+        "qty": "½",
+        "item": "jalapeno, seeded and diced"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "chopped cilantro"
+      },
+      {
+        "qty": "to taste",
+        "item": "juice of 1 lime"
+      },
+      {
+        "qty": "to taste",
+        "item": "Corn tortillas"
+      },
+      {
+        "qty": "to taste",
+        "item": "Queso fresco"
+      }
+    ],
+    "steps": [
+      "Coat the lamb chops with the rub mix.",
+      "Grill about 3 minutes per side, or to your preferred doneness; 145°F is the recommended minimum for lamb. Slice.",
+      "For the slaw, whisk the mayonnaise, sugar, vinegar, 1 1/2 tsp lime juice and the zest, then toss with the coleslaw mix and mint.",
+      "For the salsa, mix the cucumber, red onion, jalapeño, cilantro and the juice of 1 lime.",
+      "Fill warm corn tortillas with lamb, slaw, salsa and queso fresco."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, wheat, lactose, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
+  },
+  {
+    "id": "fam-hoy-julia-childs-deconstructed-thanksgiving-turkey",
+    "name": "Julia Child's Deconstructed Thanksgiving Turkey",
+    "emoji": "🦃",
+    "category": "dinner",
+    "time": "3 hr",
+    "serves": 10,
+    "difficulty": "easy",
+    "tags": [
+      "house of yumm",
+      "dinner"
+    ],
+    "source": "https://houseofyumm.com/julia-childs-deconstructed-thanksgiving-turkey/",
+    "image": "https://houseofyumm.com/wp-content/uploads/2017/11/Julias-Thanksgiving-Turkey.jpg",
+    "added": "2026-12-27",
+    "ingredients": [
+      {
+        "qty": "10-12 pound",
+        "item": "turkey"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "salt, for the thighs"
+      },
+      {
+        "qty": "½ tsp",
+        "item": "ground black pepper, for the thighs"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "chopped sage, for the thighs"
+      },
+      {
+        "qty": "12 cups",
+        "item": "water, brine"
+      },
+      {
+        "qty": "½ cup",
+        "item": "salt, brine"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "butter, softened to room temperature, herb butter"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced, herb butter"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "rosemary, chopped, herb butter"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "thyme, chopped, herb butter"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "sage, chopped, herb butter"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "parsley, chopped, herb butter"
+      },
+      {
+        "qty": "",
+        "item": "zest of 1 small lemon, herb butter"
+      },
+      {
+        "qty": "1 tbsp",
+        "item": "olive oil, stock"
+      },
+      {
+        "qty": "",
+        "item": "bones removed from the turkey, plus any other scraps, stock"
+      },
+      {
+        "qty": "4 cups",
+        "item": "chicken broth, low sodium, stock"
+      },
+      {
+        "qty": "3 stalks",
+        "item": "celery, chopped, stock"
+      },
+      {
+        "qty": "2",
+        "item": "carrots, peeled and chopped, stock"
+      },
+      {
+        "qty": "1",
+        "item": "onion, diced, stock"
+      },
+      {
+        "qty": "1",
+        "item": "stem rosemary, with leaves, stock"
+      },
+      {
+        "qty": "3",
+        "item": "stems thyme, with leaves, stock"
+      },
+      {
+        "qty": "¼ cup",
+        "item": "parsley, stock"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper, stock"
+      },
+      {
+        "qty": "",
+        "item": "the strained turkey stock, gravy"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "butter, gravy"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "all purpose flour, gravy"
+      },
+      {
+        "qty": "to taste",
+        "item": "salt and pepper, gravy"
+      },
+      {
+        "qty": "1 loaf",
+        "item": "white sandwich bread, stuffing"
+      },
+      {
+        "qty": "½ cup",
+        "item": "yellow onion, diced, stuffing"
+      },
+      {
+        "qty": "2 cloves",
+        "item": "garlic, minced, stuffing"
+      },
+      {
+        "qty": "2 tbsp",
+        "item": "butter, stuffing"
+      },
+      {
+        "qty": "2 tsp",
+        "item": "fresh rosemary, chopped, stuffing"
+      },
+      {
+        "qty": "2 tsp",
+        "item": "fresh thyme, chopped, stuffing"
+      },
+      {
+        "qty": "1 tsp",
+        "item": "sage, chopped, stuffing"
+      },
+      {
+        "qty": "4 large",
+        "item": "eggs, beaten, stuffing"
+      }
+    ],
+    "steps": [
+      "Take off the leg quarters: cut through the skin around each thigh where it meets the breast, push the leg forward to pop the joint, and cut through it.",
+      "Bone the thighs: cut along both sides of each thigh bone, slide the knife under it, and cut through the cartilage at the joint to free it. Season the inside with 1 tsp salt, 1/2 tsp pepper and the chopped sage. Close each thigh with two wooden skewers and tie with kitchen twine. Cover and refrigerate 6 to 12 hours.",
+      "Remove the backbone: cut through the ribs along each side of it with kitchen shears, bend it back to pop the shoulder joints, and cut through them. Save the bones and scraps for the stock.",
+      "Dissolve 1/2 cup salt in the 12 cups water in a pot that fits in the refrigerator. Brine the breast 6 to 12 hours.",
+      "Heat the oven to 300°F. Cube the bread, spread it on a lined baking sheet, and bake about 30 minutes, until dry and crunchy. Tip it into a large bowl.",
+      "Melt 2 tbsp butter in a skillet over medium heat. Cook the yellow onion about 3 minutes, add 2 cloves of garlic for 30 seconds, and pour it over the bread with the stuffing rosemary, thyme and sage.",
+      "Pat the breast dry. Mix the softened butter with the remaining garlic, the chopped rosemary, thyme, sage and parsley and the lemon zest. Rub half of it over the breast skin.",
+      "Heat the oven to 425°F. Sear the breast skin side down in a large oven-safe skillet over medium-high heat about 2 minutes, then roast it in the skillet 30 minutes.",
+      "Beat the eggs into the stuffing and spread it in a large roasting pan. Set the breast, skin side up, and the thighs on top, tucking the stuffing underneath. Coat the thighs with the rest of the herb butter.",
+      "Lower the oven to 350°F and roast 50 to 75 minutes, until the breast reaches 160 to 165°F and the thighs 175 to 180°F. Rest about 20 minutes, then stir the stuffing into the pan juices.",
+      "For the stock, heat the olive oil in a large pot over medium heat and brown the neck and bones for several minutes. Add the broth, celery, onion, carrots and herb stems. Boil, then simmer 30 to 45 minutes. Strain, let stand 20 minutes, and skim off the fat.",
+      "For the gravy, melt 2 tbsp butter in a pot over medium heat. Stir in the flour and cook 2 to 3 minutes, until browned. Add the stock and simmer 5 to 7 minutes, until thickened. Season with salt and pepper."
+    ],
+    "fodmapNote": "Not low-FODMAP as written — onion, garlic, wheat, high-FODMAP vegetables. Swap fresh garlic and onion for garlic-infused oil and the green onion tops, replace packet mixes with your own herbs and spices, use lactose-free dairy or a hard cheese, and keep canned legumes to about 1/4 cup drained and rinsed per serve."
   }
 ];
 
